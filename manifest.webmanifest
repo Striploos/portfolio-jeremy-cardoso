@@ -1,0 +1,19 @@
+{
+  "name": "Jérémy Cardoso — Portfolio",
+  "short_name": "J. Cardoso",
+  "description": "Portfolio de Jérémy Cardoso, étudiant en 2e année de BUT Informatique à l'IUT de Bordeaux (Gradignan). Projets Java, C#, Python, SQL, JavaScript et Linux.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#622013",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

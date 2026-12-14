@@ -1,0 +1,18 @@
+name: Signaler un bug
+description: Signaler un problème d'affichage, d'accessibilité ou de comportement sur le portfolio.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description du problème
+      placeholder: Décrivez ce qui ne fonctionne pas comme prévu.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Navigateur et appareil
+      placeholder: Ex. Safari iOS 18, Firefox Linux, Chrome Desktop...
+    validations:
+      required: true

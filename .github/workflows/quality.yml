@@ -1,0 +1,125 @@
+name: Qualité & Vérifications Sécurité
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality-and-security:
+    name: Syntaxe, CSP, SEO, RGPD & Accessibilité statique
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Configurer Node.js 22
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: Vérifier index.html, privacy.html, CSP, JSON-LD et fichiers SEO
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const { spawnSync } = require('node:child_process');
+
+          // 1. Vérifier tous les blocs <script> et JSON-LD de index.html
+          const html = fs.readFileSync('index.html', 'utf8');
+          const scripts = [...html.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)];
+          let checked = 0;
+          let ldJsonCount = 0;
+          for (const [, attrs, body] of scripts) {
+            if (/type\s*=\s*["']application\/ld\+json["']/i.test(attrs)) {
+              JSON.parse(body);
+              ldJsonCount++;
+              continue;
+            }
+            if (!body.trim()) continue;
+            checked++;
+            const isMod = /type\s*=\s*["']module["']/i.test(attrs);
+            const tmp = `/tmp/pf_ci_${checked}.${isMod ? 'mjs' : 'js'}`;
+            fs.writeFileSync(tmp, body);
+            const r = spawnSync(process.execPath, ['--check', tmp], { encoding: 'utf8' });
+            fs.unlinkSync(tmp);
+            if (r.status !== 0) {
+              console.error(`Erreur syntaxe bloc <script> #${checked}:`, r.stderr);
+              process.exit(1);
+            }
+          }
+          if (checked < 2) {
+            console.error('Blocs <script> attendus manquants dans index.html');
+            process.exit(1);
+          }
+          if (ldJsonCount < 1) {
+            console.error('Bloc JSON-LD manquant dans index.html');
+            process.exit(1);
+          }
+          console.log(`index.html: ${checked} blocs JS valides, ${ldJsonCount} bloc(s) JSON-LD valide(s)`);
+
+          // 2. Vérifier CSP, referrer-policy, SEO et accessibilité essentielle
+          const requiredSnippets = [
+            'http-equiv="Content-Security-Policy"',
+            'name="referrer"',
+            'name="description"',
+            'rel="canonical"',
+            'skip-link',
+            'scroll-progress-bar',
+            '@media print',
+            'prefers-reduced-motion',
+            'overflow-x: clip',
+          ];
+          for (const needle of requiredSnippets) {
+            if (!html.includes(needle)) {
+              console.error(`Élément requis manquant dans index.html: ${needle}`);
+              process.exit(1);
+            }
+          }
+
+          // 3. Vérifier que tous les liens target="_blank" incluent noopener et noreferrer
+          for (const file of ['index.html', 'privacy.html']) {
+            const content = fs.readFileSync(file, 'utf8');
+            const anchors = [...content.matchAll(/<a\b[^>]*target=["']_blank["'][^>]*>/gi)];
+            for (const [tag] of anchors) {
+              if (!/rel=["'][^"']*noopener[^"']*noreferrer[^"']*["']/i.test(tag)) {
+                console.error(`Lien _blank sans rel="noopener noreferrer" dans ${file}: ${tag}`);
+                process.exit(1);
+              }
+            }
+          }
+          console.log('Liens externes (_blank): tous protégés par rel="noopener noreferrer"');
+
+          // 4. Vérifier la présence et la validité des fichiers SEO / PWA / RGPD
+          JSON.parse(fs.readFileSync('manifest.webmanifest', 'utf8'));
+          for (const requiredFile of ['privacy.html', 'robots.txt', 'sitemap.xml', 'favicon.svg', 'SECURITY.md']) {
+            if (!fs.existsSync(requiredFile)) {
+              console.error(`Fichier requis manquant: ${requiredFile}`);
+              process.exit(1);
+            }
+          }
+          console.log('Fichiers SEO, PWA, RGPD et Sécurité vérifiés');
+          NODE
+
+      - name: Valider la syntaxe YAML des workflows GitHub Actions
+        run: |
+          python3 - <<'PY'
+          import yaml, glob
+          for path in sorted(glob.glob('.github/workflows/*.yml')):
+              with open(path) as f:
+                  data = yaml.safe_load(f)
+              assert isinstance(data, dict) and 'jobs' in data, f'Workflow invalide: {path}'
+              print('YAML OK:', path)
+          PY

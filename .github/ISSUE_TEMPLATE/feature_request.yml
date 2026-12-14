@@ -1,0 +1,11 @@
+name: Suggestion d'amélioration
+description: Proposer une amélioration design, contenu ou accessibilité.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Amélioration proposée
+      placeholder: Décrivez votre suggestion.
+    validations:
+      required: true

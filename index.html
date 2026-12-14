@@ -1,743 +1,3085 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jérémy Cardoso – Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Orbitron:wght@700;900&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#faf7f2;--bg2:#efe6d8;--ink:#2a1d17;--mute:#6f625a;--card:#fff;--line:#d9c9b6;--accent:#a8805a;--key:#f1e8da;--key2:#e2cfae;--keysh:#b9a48a;--glow:none;
-  --hf:'Playfair Display',Georgia,serif;--hw:500;--bf:'Inter',system-ui,sans-serif;--r:18px;
-  box-sizing:border-box;
-}
-:root[data-theme=dark]{
-  --bg:#17161b;--bg2:#2a1840;--ink:#f3eefc;--mute:#a79cc0;--card:#211f29;--line:#8a3fd0;--accent:#c46bff;--key:#2b2933;--key2:#34303f;--keysh:#0e0d12;--glow:0 0 14px #b44cff88;
-  --hf:'Orbitron',system-ui,sans-serif;--hw:900
-}
-html{
-  scroll-behavior:smooth;
-  scroll-padding-top:80px;
-  overflow-x:clip;
-}
-*{box-sizing:border-box}
-body{
-  margin:0;
-  background:var(--bg);
-  color:var(--ink);
-  font:400 17px/1.6 var(--bf);
-  transition:background .3s,color .3s;
-  overflow-x:clip;
-}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="description" content="Portfolio de Jérémy Cardoso, étudiant en 2e année de BUT Informatique à l'IUT de Bordeaux (Gradignan). Recherche de stage en développement pour janvier-février 2027 (Bordeaux, région parisienne et Normandie)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://striploos.github.io/portfolio-jeremy-cardoso/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://striploos.github.io/portfolio-jeremy-cardoso/" />
+  <meta property="og:title" content="Jérémy Cardoso — Portfolio Développeur (BUT Informatique)" />
+  <meta property="og:description" content="Étudiant en 2e année de BUT Informatique à Gradignan. Projets Java, C#, Python, SQL, JavaScript, Linux et recherche de stage janvier-février 2027." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Jérémy Cardoso — Portfolio Développeur" />
+  <meta name="twitter:description" content="Projets logiciels, web, mobile et IoT par Jérémy Cardoso (BUT Informatique, IUT de Bordeaux)." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="J. Cardoso" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="theme-color" content="#ffffff" id="meta-theme-color" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <title>Jérémy Cardoso — Portfolio Développeur</title>
 
-/* ===================================================
-   NAVIGATION FIXE & MENU BURGER OPAQUE
-   =================================================== */
-nav{
-  position:fixed;
-  top:0;
-  left:0;
-  right:0;
-  width:100%;
-  z-index:1000;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  padding:calc(12px + env(safe-area-inset-top, 0px)) max(5vw, env(safe-area-inset-right)) 12px max(5vw, env(safe-area-inset-left));
-  background:color-mix(in srgb,var(--bg) 90%,transparent);
-  backdrop-filter:blur(12px);
-  -webkit-backdrop-filter:blur(12px);
-  border-bottom:1px solid color-mix(in srgb,var(--line) 40%,transparent);
-  transition:background .25s ease, border-color .25s ease;
-}
-/* Devient 100% opaque quand le menu est ouvert */
-nav.menu-open{
-  background:var(--bg);
-  border-bottom:1px solid var(--line);
-}
-:root[data-theme=dark] nav.menu-open{
-  background:#17161b;
-  border-bottom:1px solid #8a3fd0;
-}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "dateModified": "2026-12-14",
+    "inLanguage": "fr",
+    "url": "https://striploos.github.io/portfolio-jeremy-cardoso/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Jérémy Cardoso",
+      "jobTitle": "Étudiant en BUT Informatique — Développeur",
+      "description": "Étudiant en 2e année de BUT Informatique à l'IUT de Bordeaux (Gradignan), en recherche de stage en développement pour janvier-février 2027.",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "IUT de Bordeaux — Département Informatique (Gradignan)"
+      },
+      "knowsAbout": ["Java", "C#", "JavaScript", "Python", "SQL", "Linux", "HTML5", "CSS3", "Node.js", "Firebase"],
+      "sameAs": [
+        "https://github.com/Striploos",
+        "https://gitlab-ce.iut.u-bordeaux.fr/jecardoso",
+        "https://www.linkedin.com/in/j%C3%A9r%C3%A9my-cardoso-0615a4387/"
+      ]
+    }
+  }
+  </script>
 
-.nav-brand{
-  font-family:var(--hf);
-  font-weight:700;
-  font-size:1.15rem;
-  text-decoration:none;
-  color:var(--ink);
-  letter-spacing:-.01em;
-  white-space:nowrap;
-}
-.nav-right{
-  display:flex;
-  align-items:center;
-  gap:16px;
-}
-.nav-links{
-  display:flex;
-  align-items:center;
-  gap:16px;
-}
-.nav-links a{
-  text-decoration:none;
-  font-size:15px;
-  font-weight:500;
-  color:var(--mute);
-  transition:color .2s;
-  padding:6px 4px;
-}
-.nav-links a:hover{
-  color:var(--accent);
-}
-#theme{
-  border:1px solid var(--line);
-  background:var(--card);
-  color:var(--ink);
-  padding:7px 14px;
-  border-radius:99px;
-  font:inherit;
-  font-size:14px;
-  font-weight:500;
-  cursor:pointer;
-  white-space:nowrap;
-  box-shadow:var(--glow);
-  transition:border-color .2s, background .2s;
-}
-#theme:hover{
-  border-color:var(--accent);
-}
+  <!-- Polices Google Fonts : Inter & JetBrains Mono (repli immédiat vers polices système Apple/Linux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-/* Bouton Burger */
-.burger-btn{
-  display:none;
-  width:40px;
-  height:40px;
-  border-radius:10px;
-  border:1px solid var(--line);
-  background:var(--card);
-  color:var(--ink);
-  cursor:pointer;
-  padding:0;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:5px;
-  box-shadow:var(--glow);
-  transition:border-color .2s, background .2s;
-}
-.burger-btn:hover{
-  border-color:var(--accent);
-}
-.burger-line{
-  width:20px;
-  height:2px;
-  background:var(--ink);
-  border-radius:2px;
-  transition:transform .25s ease, opacity .2s ease;
-  transform-origin:center;
-}
-.burger-btn[aria-expanded="true"] .burger-line:nth-child(1){
-  transform:translateY(7px) rotate(45deg);
-}
-.burger-btn[aria-expanded="true"] .burger-line:nth-child(2){
-  opacity:0;
-  transform:scaleX(0);
-}
-.burger-btn[aria-expanded="true"] .burger-line:nth-child(3){
-  transform:translateY(-7px) rotate(-45deg);
-}
+  <!-- Initialisation immédiate du thème avant premier rendu (zéro flash visuel / FOUC) -->
+  <script>
+    (function () {
+      try {
+        const ls = window.localStorage;
+        const saved = ls ? ls.getItem('pf_theme') || ls.getItem('theme') : null;
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const isDark = saved ? saved === 'dark' : prefersDark;
+        const variantLight = (ls && ls.getItem('pf_variant_light')) || 'original';
+        const variantDark = (ls && ls.getItem('pf_variant_dark')) || 'calme';
+        const root = document.documentElement;
+        if (isDark) root.classList.add('dark');
+        root.dataset.themeLight = variantLight;
+        root.dataset.themeDark = variantDark;
+        const meta = document.getElementById('meta-theme-color');
+        if (meta) meta.content = isDark ? '#14110e' : '#ffffff';
+      } catch (e) {
+        // Ignorer si le stockage local est restreint
+      }
+    })();
+  </script>
 
-/* Voile d'arrière-plan (Overlay) */
-.nav-overlay{
-  position:fixed;
-  inset:0;
-  background:rgba(0, 0, 0, 0.65);
-  backdrop-filter:blur(4px);
-  -webkit-backdrop-filter:blur(4px);
-  z-index:990;
-  opacity:0;
-  visibility:hidden;
-  pointer-events:none;
-  transition:opacity .25s ease, visibility .25s;
-}
-.nav-overlay.open{
-  opacity:1;
-  visibility:visible;
-  pointer-events:auto;
-}
+  <style>
+    /* =====================================================================
+       1. DESIGN TOKENS — CHARTE ÉDITORIALE NOJIFLOW (8 THÈMES CLAIR / SOMBRE)
+    ===================================================================== */
+    :root {
+      --l-bg: 255 255 255;
+      --l-card: 244 244 246;
+      --l-subtle: 235 235 240;
+      --l-border: 222 222 228;
+      --l-text: 18 18 20;
+      --l-muted: 96 96 104;
+      --l-accent: 98 32 19;
+      --l-accentHover: 76 24 14;
+      --l-onAccent: 255 255 255;
 
-/* Menu Mobile Déroulant */
-@media(max-width:720px){
-  .burger-btn{
-    display:flex;
-  }
-  .nav-right{
-    gap:10px;
-  }
-  #theme{
-    padding:6px 12px;
-    font-size:13px;
-  }
-  .nav-links{
-    position:absolute;
-    top:100%;
-    left:0;
-    right:0;
-    flex-direction:column;
-    align-items:stretch;
-    gap:8px;
-    padding:18px max(5vw, 20px) 24px;
-    background:var(--bg); /* 100% OPAQUE */
-    border-bottom:2px solid var(--line);
-    box-shadow:0 24px 35px -5px #0006;
-    opacity:0;
-    visibility:hidden;
-    transform:translateY(-12px);
-    pointer-events:none;
-    transition:opacity .25s ease, transform .25s ease, visibility .25s;
-  }
-  :root[data-theme=dark] .nav-links{
-    background:#17161b; /* 100% OPAQUE */
-    border-bottom:2px solid #8a3fd0;
-    box-shadow:0 24px 35px -5px #000a, 0 10px 30px #8a3fd033;
-  }
-  .nav-links.open{
-    opacity:1;
-    visibility:visible;
-    transform:translateY(0);
-    pointer-events:auto;
-  }
-  .nav-links a{
-    display:block;
-    padding:14px 18px;
-    font-size:16px;
-    font-weight:600;
-    border-radius:12px;
-    background:var(--card);
-    border:1px solid var(--line);
-    color:var(--ink);
-    transition:background .2s, color .2s, border-color .2s;
-  }
-  .nav-links a:hover, .nav-links a:active{
-    background:color-mix(in srgb,var(--accent) 15%,var(--card));
-    border-color:var(--accent);
-    color:var(--accent);
-  }
-}
+      --d-bg: 20 17 14;
+      --d-card: 32 27 22;
+      --d-subtle: 42 35 28;
+      --d-border: 56 47 38;
+      --d-text: 233 223 207;
+      --d-muted: 168 154 134;
+      --d-accent: 227 160 143;
+      --d-accentHover: 235 179 165;
+      --d-accentFill: 98 32 19;
+      --d-accentFillHover: 122 42 26;
+      --d-onAccent: 246 233 235;
 
-/* ===================================================
-   HERO & CLAVIER 3D RESPONSIVE
-   =================================================== */
-.hero{
-  min-height:88vh;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:4vw;
-  /* Espace pour ne pas passer sous la nav fixe */
-  padding:calc(85px + env(safe-area-inset-top, 0px)) 5vw 8vh;
-  background:radial-gradient(120% 90% at 20% 30%,var(--bg2),transparent 70%);
-}
-h1{
-  font:var(--hw) clamp(38px,6vw,96px)/.95 var(--hf);
-  margin:0 0 20px;
-  letter-spacing:-.01em;
-  text-shadow:var(--glow);
-}
-:root[data-theme=dark] h1{
-  font-size:clamp(32px,5.2vw,72px);
-  letter-spacing:.02em;
-}
-.sub{font-size:1.2rem;margin:0 0 8px}
-.goal{color:var(--accent);margin:0 0 22px}
-.hero ul{list-style:none;padding:0;margin:0;font-family:var(--bf)}
-:root[data-theme=dark] .hero ul{font-family:'JetBrains Mono',monospace}
+      /* Alias actifs (mode clair par défaut) */
+      --bg: var(--l-bg);
+      --card: var(--l-card);
+      --subtle: var(--l-subtle);
+      --border: var(--l-border);
+      --text: var(--l-text);
+      --muted: var(--l-muted);
+      --accent: var(--l-accent);
+      --accent-hover: var(--l-accentHover);
+      --accent-fill: var(--l-accent);
+      --accent-fill-hover: var(--l-accentHover);
+      --on-accent: var(--l-onAccent);
 
-/* Clavier 3D */
-.kb-wrap{
-  perspective:1100px;
-  max-width:460px;
-  margin:0 auto;
-  width:100%;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-}
-.kb{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-  padding:24px;
-  border-radius:22px;
-  background:var(--key2);
-  box-shadow:0 16px 0 var(--keysh),0 45px 40px -15px #0008,0 0 0 2px #0001;
-  transform:rotateX(42deg) rotateZ(-14deg);
-  transform-origin:center;
-  width:100%;
-  max-width:440px;
-  transition:transform .3s ease;
-}
-:root[data-theme=dark] .kb{
-  background:#0e0d12;
-  box-shadow:0 16px 0 #050408,0 45px 50px -15px #8a3fd0aa,0 0 0 2px #c46bff55;
-}
-.key{
-  aspect-ratio:1;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  gap:4px;
-  border:1px solid #ffffff33;
-  padding:0;
-  font-family:inherit;
-  text-align:center;
-  border-radius:14px;
-  background:var(--key);
-  color:var(--ink);
-  text-decoration:none;
-  font:700 15px/1.1 var(--bf);
-  box-shadow:0 10px 0 var(--keysh),0 12px 10px #0005;
-  transition:transform .12s,box-shadow .12s;
-  cursor:default;
-}
-a.key{cursor:pointer}
-.key:hover,.key:focus-visible{
-  transform:translateY(4px);
-  box-shadow:0 6px 0 var(--keysh),0 8px 6px #0004;
-}
-.key[aria-pressed=true]{
-  transform:translateY(8px);
-  box-shadow:0 2px 0 var(--keysh),inset 0 3px 8px #0003;
-  background:var(--key2);
-}
-:root[data-theme=dark] .key{
-  --c:var(--accent)!important;
-  color:var(--accent);
-  border-color:#c46bff44;
-  box-shadow:0 10px 0 var(--keysh),0 12px 10px #000a,inset 0 0 0 1px #c46bff55;
-}
-:root[data-theme=dark] .key svg{
-  filter:drop-shadow(0 0 6px var(--accent));
-}
-:root[data-theme=dark] .key:hover,:root[data-theme=dark] .key:focus-visible{
-  box-shadow:0 6px 0 var(--keysh),0 8px 6px #000a,inset 0 0 0 1px #c46bff55;
-}
-:root[data-theme=dark] .key[aria-pressed=true]{
-  background:#3a1d5c;
-  transform:translateY(8px);
-  box-shadow:0 2px 0 var(--keysh),inset 0 0 0 2px var(--accent),0 0 24px var(--accent);
-}
-.key small{display:block;font-weight:400;font-size:10px;color:var(--mute)}
-.key svg{width:28px;height:28px}
-.key span{font-size:12px;font-weight:500}
+      /* Tokens clavier mécanique 3D (clarté éditoriale) */
+      --kb-frame: rgb(235 235 240);
+      --kb-frame-edge: rgb(206 206 214);
+      --kb-key: rgb(255 255 255);
+      --kb-key-pressed: rgb(244 244 246);
+      --kb-key-edge: rgb(208 208 216);
+      --kb-shadow: rgba(18, 18, 20, 0.16);
 
-/* Adaptation Clavier Mobile */
-@media(max-width:820px){
-  .hero{
-    grid-template-columns:1fr;
-    gap:5vh;
-    padding:calc(75px + env(safe-area-inset-top, 0px)) 5vw 6vh;
-    text-align:left;
-  }
-  .kb-wrap{
-    perspective:850px;
-    max-width:380px;
-  }
-  .kb{
-    padding:18px;
-    gap:12px;
-    transform:rotateX(24deg) rotateZ(-6deg);
-    border-radius:18px;
-  }
-}
-@media(max-width:520px){
-  .hero{
-    padding:calc(70px + env(safe-area-inset-top, 0px)) 4vw 5vh;
-    gap:4vh;
-  }
-  .kb-wrap{
-    perspective:700px;
-    max-width:320px;
-  }
-  .kb{
-    padding:14px 12px;
-    gap:9px;
-    transform:rotateX(16deg) rotateZ(-4deg);
-    border-radius:16px;
-    box-shadow:0 10px 0 var(--keysh),0 25px 25px -10px #0007;
-  }
-  :root[data-theme=dark] .kb{
-    box-shadow:0 10px 0 #050408,0 25px 30px -10px #8a3fd099;
-  }
-  .key{
-    border-radius:10px;
-    font-size:13px;
-    box-shadow:0 6px 0 var(--keysh),0 8px 6px #0004;
-  }
-  .key svg{width:22px;height:22px}
-  .key span{font-size:11px}
-  .key:hover,.key:focus-visible{
-    transform:translateY(3px);
-    box-shadow:0 3px 0 var(--keysh);
-  }
-  .key[aria-pressed=true]{
-    transform:translateY(5px);
-    box-shadow:0 1px 0 var(--keysh);
-  }
-}
-@media(max-width:360px){
-  .kb-wrap{
-    max-width:280px;
-  }
-  .kb{
-    padding:10px 8px;
-    gap:6px;
-    transform:rotateX(12deg) rotateZ(-2deg);
-  }
-  .key{
-    border-radius:8px;
-    font-size:11px;
-  }
-  .key svg{width:18px;height:18px}
-  .key span{font-size:10px}
-}
+      /* Typographie (100 % sans-serif & monospace) */
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+      --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
-/* ===================================================
-   AUTRES SECTIONS DU PORTFOLIO
-   =================================================== */
-#badge{margin-bottom:6px}
-#badge[hidden]{display:none}
-.on-b{background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important;cursor:default}
-#badge .chip{margin-right:6px}
-.scroll{text-align:center;color:var(--mute);margin:-2vh 0 2vh;font-size:14px}
-section{padding:6vh 5vw;max-width:1200px;margin:auto}
-h2{font:var(--hw) clamp(26px,3.5vw,38px)/1.1 var(--hf);margin:0 0 24px}
-.bar{display:flex;gap:14px;margin-bottom:12px}
-.bar input{flex:1;padding:14px 22px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;box-shadow:var(--glow)}
-.bar button,.chip{padding:12px 26px;border-radius:99px;border:1px solid var(--line);background:var(--key2);color:var(--ink);font:inherit;cursor:pointer}
-:root[data-theme=dark] .bar button,:root[data-theme=dark] .chip{background:#2a1840;box-shadow:var(--glow)}
-.chip{padding:6px 16px;font-size:14px}
-.chip[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;margin-top:20px}
-.card{background:var(--card);border-radius:var(--r);border:1px solid color-mix(in srgb,var(--line) 50%,transparent);padding:26px;box-shadow:0 10px 24px -14px #0004,var(--glow)}
-.card h3{margin:0 0 4px;font:600 20px/1.2 var(--bf)}
-.card .yr{color:var(--mute);font-size:14px;margin:0 0 12px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.tags span{font-size:13px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
-#none{display:none;color:var(--mute)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
-footer{padding:40px 5vw;color:var(--mute);text-align:center}
+      color-scheme: light;
+    }
 
-@media(max-width:820px){
-  .two{grid-template-columns:1fr}
-  .bar{flex-wrap:wrap}
-}
-@media(prefers-reduced-motion:reduce){
-  *{transition:none!important;scroll-behavior:auto!important}
-}
-</style>
+    html[data-theme-light="papier"] {
+      --l-bg: 245 243 238;
+      --l-card: 235 232 225;
+      --l-subtle: 225 221 212;
+      --l-border: 211 206 195;
+      --l-text: 38 36 33;
+      --l-muted: 107 102 93;
+      --kb-frame: rgb(225 221 212);
+      --kb-frame-edge: rgb(195 189 177);
+      --kb-key: rgb(251 250 246);
+      --kb-key-pressed: rgb(235 232 225);
+      --kb-key-edge: rgb(198 192 180);
+    }
+    html[data-theme-light="calme"] {
+      --l-bg: 244 233 214;
+      --l-card: 234 220 196;
+      --l-subtle: 224 208 181;
+      --l-border: 210 192 162;
+      --l-text: 61 52 40;
+      --l-muted: 99 83 61;
+      --kb-frame: rgb(224 208 181);
+      --kb-frame-edge: rgb(191 171 140);
+      --kb-key: rgb(249 240 224);
+      --kb-key-pressed: rgb(234 220 196);
+      --kb-key-edge: rgb(194 175 144);
+    }
+    html[data-theme-light="gras"] {
+      --l-bg: 255 255 255;
+      --l-card: 239 239 244;
+      --l-subtle: 229 229 234;
+      --l-border: 199 199 204;
+      --l-text: 0 0 0;
+      --l-muted: 58 58 60;
+    }
+
+    html.dark {
+      --bg: var(--d-bg);
+      --card: var(--d-card);
+      --subtle: var(--d-subtle);
+      --border: var(--d-border);
+      --text: var(--d-text);
+      --muted: var(--d-muted);
+      --accent: var(--d-accent);
+      --accent-hover: var(--d-accentHover);
+      --accent-fill: var(--d-accentFill);
+      --accent-fill-hover: var(--d-accentFillHover);
+      --on-accent: var(--d-onAccent);
+
+      --kb-frame: rgb(32 27 22);
+      --kb-frame-edge: rgb(10 8 6);
+      --kb-key: rgb(44 37 30);
+      --kb-key-pressed: rgb(56 47 38);
+      --kb-key-edge: rgb(14 11 9);
+      --kb-shadow: rgba(0, 0, 0, 0.55);
+
+      color-scheme: dark;
+    }
+    html.dark[data-theme-dark="original"] {
+      --d-bg: 0 0 0;
+      --d-card: 28 28 30;
+      --d-subtle: 44 44 46;
+      --d-border: 56 56 58;
+      --d-text: 255 255 255;
+      --d-muted: 161 161 166;
+      --kb-frame: rgb(24 24 26);
+      --kb-frame-edge: rgb(8 8 10);
+      --kb-key: rgb(38 38 42);
+      --kb-key-pressed: rgb(52 52 56);
+      --kb-key-edge: rgb(12 12 14);
+    }
+    html.dark[data-theme-dark="papier"] {
+      --d-bg: 20 19 17;
+      --d-card: 31 30 27;
+      --d-subtle: 42 41 37;
+      --d-border: 55 53 47;
+      --d-text: 231 227 218;
+      --d-muted: 163 158 147;
+    }
+    html.dark[data-theme-dark="gras"] {
+      --d-bg: 0 0 0;
+      --d-card: 28 28 30;
+      --d-subtle: 44 44 46;
+      --d-border: 72 72 74;
+      --d-text: 255 255 255;
+      --d-muted: 209 209 214;
+      --kb-frame: rgb(28 28 30);
+      --kb-key: rgb(44 44 46);
+    }
+    html[data-theme-light="gras"]:not(.dark) body,
+    html.dark[data-theme-dark="gras"] body {
+      font-weight: 500;
+    }
+
+    /* =====================================================================
+       2. RESET, ACCESSIBILITÉ, SAFE AREAS & ANTI-DÉFILEMENT HORIZONTAL
+    ===================================================================== */
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+      overflow-x: clip;
+      max-width: 100%;
+      overscroll-behavior-x: none;
+    }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background: rgb(var(--bg));
+      color: rgb(var(--text));
+      font: 400 16px/1.6 var(--font-sans);
+      letter-spacing: -0.012em;
+      font-feature-settings: "ss03";
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: clip;
+      max-width: 100%;
+      overscroll-behavior-x: none;
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+      padding-bottom: env(safe-area-inset-bottom);
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    ::selection {
+      background: rgb(var(--accent) / 0.2);
+    }
+    .dark ::selection {
+      background: rgb(var(--accent) / 0.35);
+    }
+    a { color: inherit; }
+    [hidden] { display: none !important; }
+    button, input, summary { font-family: inherit; }
+    button, summary, [role="button"] { touch-action: manipulation; }
+    :focus-visible {
+      outline: 2px solid rgb(var(--accent));
+      outline-offset: 3px;
+    }
+    @media (pointer: coarse) {
+      input, textarea, select { font-size: 16px !important; }
+    }
+    @media (hover: none) {
+      .nf-kbd { display: none !important; }
+    }
+
+    /* Lien Aller au contenu (Skip link) */
+    .skip-link {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 90;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgb(var(--accent-fill));
+      color: rgb(var(--on-accent));
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.24);
+      transform: translateY(-200%);
+      transition: transform 0.16s ease;
+    }
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    /* Barre de progression au scroll (CSS scroll-timeline + fallback JS) */
+    #scroll-progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      z-index: 70;
+      background: rgb(var(--accent));
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      pointer-events: none;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (animation-timeline: scroll()) {
+        @keyframes nfGrowScroll {
+          from { transform: scaleX(0); }
+          to { transform: scaleX(1); }
+        }
+        #scroll-progress-bar {
+          animation: nfGrowScroll auto linear;
+          animation-timeline: scroll(root);
+        }
+      }
+    }
+
+    /* Barre de défilement discrète */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb {
+      background: rgb(var(--muted) / 0.3);
+      border-radius: 9999px;
+    }
+
+    /* =====================================================================
+       3. PRIMITIVES D'ANIMATION, RAYONS CONCENTRIQUES & COQUILLE ULTRA-WIDE
+    ===================================================================== */
+    .nf-concentric-outer {
+      border-radius: var(--r-out, 20px);
+    }
+    .nf-concentric-inner {
+      border-radius: max(
+        calc(var(--r-out, 20px) / 2),
+        calc(var(--r-out, 20px) - var(--r-pad, 12px) - var(--r-b, 1px))
+      );
+    }
+    .nf-press {
+      transition: transform 0.13s cubic-bezier(0.25, 0.1, 0.25, 1), background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+    .nf-press:active:not(:disabled) {
+      transform: scale(0.97);
+    }
+    .nf-lift {
+      transition: transform 0.2s cubic-bezier(0.25, 0.1, 0.25, 1), border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .nf-lift:hover {
+      transform: translateY(-2px);
+    }
+
+    @keyframes nfStaggerIn {
+      from { opacity: 0; transform: translate(4px, 8px); }
+      to { opacity: 1; transform: translate(0, 0); }
+    }
+    .nf-stagger {
+      animation: nfStaggerIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation-delay: calc(min(var(--stagger-i, 0), 9) * 30ms);
+    }
+
+    @keyframes nfMaskReveal {
+      from {
+        opacity: 0;
+        clip-path: inset(0 0 8% 0 round var(--nf-modal-r, 22px));
+        transform: scale(0.95) translateY(6px);
+      }
+      to {
+        opacity: 1;
+        clip-path: inset(0 0 0 0 round var(--nf-modal-r, 22px));
+        transform: scale(1) translateY(0);
+      }
+    }
+    @keyframes nfMaskExit {
+      from { opacity: 1; transform: scale(1) translateY(0); }
+      to { opacity: 0; transform: scale(0.95) translateY(4px); }
+    }
+    .nf-mask-reveal {
+      animation: nfMaskReveal 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .nf-mask-exit {
+      animation: nfMaskExit 0.175s ease-in forwards;
+    }
+
+    @keyframes nfPopoverIn {
+      from { opacity: 0; transform: scale(0.95) translateY(-4px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    @keyframes nfPopoverOut {
+      from { opacity: 1; transform: scale(1) translateY(0); }
+      to { opacity: 0; transform: scale(0.95) translateY(-3px); }
+    }
+    .nf-popover-in {
+      transform-origin: top right;
+      animation: nfPopoverIn 0.19s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .nf-popover-out {
+      transform-origin: top right;
+      animation: nfPopoverOut 0.15s ease-in forwards;
+    }
+
+    @keyframes nfBlurSwap {
+      0% { opacity: 0; filter: blur(4px); transform: scale(0.84); }
+      100% { opacity: 1; filter: blur(0); transform: scale(1); }
+    }
+    .nf-icon-swap {
+      animation: nfBlurSwap 0.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes nfCheckDraw {
+      from { stroke-dashoffset: 24; }
+      to { stroke-dashoffset: 0; }
+    }
+    .nf-check-path {
+      stroke-dasharray: 24;
+      stroke-dashoffset: 0;
+      animation: nfCheckDraw 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes toastIn {
+      0% { opacity: 0; transform: translate(10px, 14px) scale(0.94, 1.12); }
+      55% { opacity: 1; transform: translate(2px, 3px) scale(1.02, 0.98); }
+      100% { opacity: 1; transform: translate(0, 0) scale(1, 1); }
+    }
+    .animate-toast {
+      animation: toastIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes nfShimmer {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    .nf-skel {
+      background: linear-gradient(
+        90deg,
+        rgb(var(--subtle) / 0.55) 25%,
+        rgb(var(--card) / 0.96) 50%,
+        rgb(var(--subtle) / 0.55) 75%
+      );
+      background-size: 200% 100%;
+      animation: nfShimmer 1.35s ease-in-out infinite;
+    }
+
+    /* Mise en scène par contraste lors d'une modale ouverte */
+    body.nf-modal-open main,
+    body.nf-modal-open .site-header,
+    body.nf-modal-open .site-footer {
+      filter: brightness(0.92);
+      transition: filter 0.18s ease;
+    }
+    html.dark body.nf-modal-open main,
+    html.dark body.nf-modal-open .site-header,
+    html.dark body.nf-modal-open .site-footer {
+      filter: brightness(0.75);
+    }
+
+    /* Coquille responsive du mobile (320px) aux écrans Ultra-Wide (21:9 / 32:9) */
+    .nf-shell {
+      width: 100%;
+      max-width: 72rem;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: clamp(16px, 4vw, 28px);
+      padding-right: clamp(16px, 4vw, 28px);
+    }
+    @media (min-width: 1536px) {
+      .nf-shell { max-width: 90rem; padding-left: 40px; padding-right: 40px; }
+    }
+    @media (min-width: 1920px) {
+      .nf-shell { max-width: 110rem; padding-left: 56px; padding-right: 56px; }
+    }
+    @media (min-width: 2400px) {
+      .nf-shell { max-width: 136rem; padding-left: 72px; padding-right: 72px; }
+    }
+
+    /* =====================================================================
+       4. EN-TÊTE STICKY TRANSLUCIDE, POPOVER THÈMES & MENU MOBILE ACCESSIBLE
+    ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      width: 100%;
+      max-width: 100%;
+      padding-top: env(safe-area-inset-top, 0px);
+      background: rgb(var(--bg) / 0.82);
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      border-bottom: 0.5px solid rgb(var(--border));
+      transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+    .site-header.menu-open {
+      background: rgb(var(--bg));
+    }
+    .header-inner {
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-width: 0;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: -0.015em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: rgb(var(--accent-fill));
+      color: rgb(var(--on-accent));
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: -0.02em;
+      border: 0.5px solid rgba(255, 255, 255, 0.16);
+      flex-shrink: 0;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-right: 6px;
+    }
+    .nav-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+      padding: 0 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      color: rgb(var(--muted));
+      transition: color 0.16s ease, background-color 0.16s ease;
+      white-space: nowrap;
+    }
+    .nav-links a:hover,
+    .nav-links a[aria-current="location"] {
+      color: rgb(var(--text));
+      background: rgb(var(--card));
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 0.5px solid transparent;
+      background: transparent;
+      color: rgb(var(--text));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .icon-btn:hover {
+      background: rgb(var(--card));
+      border-color: rgb(var(--border));
+    }
+    .icon-btn svg { width: 18px; height: 18px; }
+    #icon-sun { display: none; }
+    html.dark #icon-moon { display: none; }
+    html.dark #icon-sun { display: block; }
+
+    /* Popover nuances de thème (NojiFlow style, rayons concentriques) */
+    .theme-menu-wrap {
+      position: relative;
+    }
+    .theme-popover {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 8px);
+      width: 248px;
+      max-width: calc(100vw - 24px);
+      padding: 12px;
+      --r-out: 18px;
+      --r-pad: 12px;
+      --r-b: 1px;
+      background: rgb(var(--bg));
+      border: 0.5px solid rgb(var(--border));
+      box-shadow: 0 20px 52px -14px rgba(0, 0, 0, 0.28);
+      z-index: 60;
+    }
+    html.dark .theme-popover {
+      background: rgb(var(--card));
+      border-color: rgba(255, 255, 255, 0.14);
+      box-shadow: 0 24px 60px -14px rgba(0, 0, 0, 0.65);
+    }
+    .theme-popover[hidden] { display: none; }
+    .theme-pop-title {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgb(var(--muted));
+      margin: 2px 4px 10px;
+    }
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .theme-opt {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 6px 10px;
+      border: 0.5px solid rgb(var(--border));
+      background: rgb(var(--card));
+      color: rgb(var(--text));
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: left;
+    }
+    html.dark .theme-opt {
+      background: rgb(var(--bg));
+    }
+    .theme-opt[aria-pressed="true"] {
+      border-color: rgb(var(--accent));
+      box-shadow: inset 0 0 0 1px rgb(var(--accent));
+    }
+    .theme-swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(128, 128, 128, 0.35);
+      flex-shrink: 0;
+    }
+
+    /* Bouton Burger Mobile */
+    .burger-btn {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 0.5px solid rgb(var(--border));
+      background: rgb(var(--card));
+      color: rgb(var(--text));
+      cursor: pointer;
+      padding: 0;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .burger-line {
+      width: 18px;
+      height: 1.8px;
+      background: currentColor;
+      border-radius: 2px;
+      transition: transform 0.22s ease, opacity 0.18s ease;
+    }
+    .burger-btn[aria-expanded="true"] .burger-line:nth-child(1) {
+      transform: translateY(6.8px) rotate(45deg);
+    }
+    .burger-btn[aria-expanded="true"] .burger-line:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    .burger-btn[aria-expanded="true"] .burger-line:nth-child(3) {
+      transform: translateY(-6.8px) rotate(-45deg);
+    }
+
+    .nav-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      z-index: 35;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.22s ease, visibility 0.22s;
+    }
+    .nav-overlay.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    @media (max-width: 760px) {
+      .burger-btn { display: inline-flex; }
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        margin-right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 14px 16px 20px;
+        background: rgb(var(--bg));
+        border-bottom: 1px solid rgb(var(--border));
+        box-shadow: 0 24px 44px -10px rgba(0, 0, 0, 0.3);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        pointer-events: none;
+        transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+      }
+      .nav-links.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        pointer-events: auto;
+      }
+      .nav-links a {
+        min-height: 46px;
+        padding: 0 16px;
+        border-radius: 12px;
+        background: rgb(var(--card));
+        border: 0.5px solid rgb(var(--border));
+        color: rgb(var(--text));
+        font-size: 15px;
+        font-weight: 600;
+      }
+    }
+
+    /* =====================================================================
+       5. HERO & CLAVIER MÉCANIQUE 3D ÉDITORIAL
+    ===================================================================== */
+    main {
+      overflow-x: clip;
+      max-width: 100%;
+    }
+    .hero {
+      padding-top: clamp(36px, 6vh, 72px);
+      padding-bottom: clamp(40px, 7vh, 80px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      align-items: center;
+      gap: clamp(32px, 5vw, 72px);
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgb(var(--card));
+      border: 0.5px solid rgb(var(--border));
+      color: rgb(var(--accent));
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      max-width: 100%;
+    }
+    .status-pill svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    h1 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(38px, 5vw, 68px);
+      line-height: 1.04;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+      margin: 0 0 18px;
+    }
+    .hero-lead {
+      font-size: clamp(16px, 1.45vw, 19px);
+      line-height: 1.55;
+      color: rgb(var(--muted));
+      max-width: 54ch;
+      margin: 0 0 26px;
+      text-wrap: pretty;
+    }
+    .hero-lead strong {
+      color: rgb(var(--text));
+      font-weight: 600;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: 14px;
+      font-size: 14.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 0.5px solid transparent;
+    }
+    .btn-primary {
+      background: rgb(var(--accent-fill));
+      color: rgb(var(--on-accent));
+    }
+    .btn-primary:hover {
+      background: rgb(var(--accent-fill-hover));
+    }
+    .btn-secondary {
+      background: rgb(var(--card));
+      color: rgb(var(--text));
+      border-color: rgb(var(--border));
+    }
+    .btn-secondary:hover {
+      background: rgb(var(--subtle));
+    }
+    .btn-primary svg, .btn-secondary svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    .hero-meta {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 0.5px solid rgb(var(--border));
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px 28px;
+      font-size: 13px;
+      color: rgb(var(--muted));
+    }
+    .hero-meta strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgb(var(--text));
+    }
+
+    /* Clavier 3D Sculpté */
+    .kb-column {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 0;
+    }
+    .kb-wrap {
+      perspective: 1100px;
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 8px 0 36px;
+    }
+    .kb {
+      --r-out: 24px;
+      --r-pad: 18px;
+      --r-b: 1px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      padding: 18px;
+      width: 100%;
+      max-width: 420px;
+      background: var(--kb-frame);
+      border: 1px solid rgb(var(--border));
+      box-shadow:
+        0 14px 0 var(--kb-frame-edge),
+        0 34px 44px -18px var(--kb-shadow),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      transform: rotateX(34deg) rotateZ(-11deg);
+      transform-origin: center;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
+    }
+    html.dark .kb {
+      box-shadow:
+        0 14px 0 var(--kb-frame-edge),
+        0 36px 52px -18px var(--kb-shadow),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+    .key {
+      aspect-ratio: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 6px;
+      border-radius: 12px;
+      border: 0.5px solid rgb(var(--border));
+      background: var(--kb-key);
+      color: rgb(var(--text));
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      position: relative;
+      box-shadow:
+        0 8px 0 var(--kb-key-edge),
+        0 11px 14px -4px var(--kb-shadow),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.12s ease, background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    html.dark .key {
+      box-shadow:
+        0 8px 0 var(--kb-key-edge),
+        0 11px 14px -4px var(--kb-shadow),
+        inset 0 1px 0 rgba(255, 255, 255, 0.09);
+    }
+    .key svg {
+      width: 24px;
+      height: 24px;
+      color: rgb(var(--muted));
+      transition: color 0.16s ease;
+    }
+    .key:hover,
+    .key:focus-visible {
+      transform: translateY(3px);
+      box-shadow:
+        0 5px 0 var(--kb-key-edge),
+        0 7px 10px -4px var(--kb-shadow),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      border-color: rgb(var(--accent) / 0.55);
+    }
+    .key:hover svg,
+    .key:focus-visible svg {
+      color: rgb(var(--accent));
+    }
+    .key[aria-pressed="true"] {
+      transform: translateY(7px);
+      background: rgb(var(--accent-fill));
+      color: rgb(var(--on-accent));
+      border-color: rgb(var(--accent-fill));
+      box-shadow:
+        0 1px 0 var(--kb-key-edge),
+        inset 0 2px 6px rgba(0, 0, 0, 0.22);
+    }
+    .key[aria-pressed="true"] svg {
+      color: rgb(var(--on-accent));
+    }
+    .key-ext::after {
+      content: "↗";
+      position: absolute;
+      top: 6px;
+      right: 8px;
+      font-size: 10px;
+      color: rgb(var(--muted));
+      opacity: 0.7;
+    }
+    .kb-caption {
+      margin: 8px 0 0;
+      font-size: 12.5px;
+      color: rgb(var(--muted));
+      text-align: center;
+      max-width: 36ch;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+      }
+      .kb-wrap {
+        max-width: 370px;
+        perspective: 900px;
+        padding-bottom: 14px;
+      }
+      .kb {
+        transform: rotateX(20deg) rotateZ(-5deg);
+        padding: 14px;
+        gap: 10px;
+      }
+    }
+    @media (max-width: 480px) {
+      .kb-wrap {
+        max-width: 316px;
+        perspective: 720px;
+      }
+      .kb {
+        transform: rotateX(12deg) rotateZ(-2deg);
+        padding: 12px;
+        gap: 8px;
+        --r-out: 18px;
+        box-shadow:
+          0 9px 0 var(--kb-frame-edge),
+          0 22px 28px -14px var(--kb-shadow);
+      }
+      .key {
+        border-radius: 10px;
+        font-size: 11.5px;
+        gap: 4px;
+        box-shadow:
+          0 6px 0 var(--kb-key-edge),
+          0 8px 10px -4px var(--kb-shadow);
+      }
+      .key svg { width: 20px; height: 20px; }
+      .key[aria-pressed="true"] {
+        transform: translateY(5px);
+        box-shadow: 0 1px 0 var(--kb-key-edge);
+      }
+    }
+
+    /* =====================================================================
+       6. SECTIONS, RECHERCHE EN PLACE, CARTES PROJETS, FAQ & FOOTER
+    ===================================================================== */
+    .section-block {
+      padding-top: clamp(44px, 6.5vh, 76px);
+      padding-bottom: clamp(44px, 6.5vh, 76px);
+      border-top: 0.5px solid rgb(var(--border) / 0.75);
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(26px, 3vw, 36px);
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .section-sub {
+      margin: 6px 0 0;
+      font-size: 14.5px;
+      color: rgb(var(--muted));
+    }
+    .sync-status {
+      font-size: 12.5px;
+      color: rgb(var(--muted));
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Barre de recherche + filtres rapides */
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .search-field {
+      position: relative;
+      flex: 1 1 280px;
+      min-width: 0;
+    }
+    .search-field svg.search-ico {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: rgb(var(--muted));
+      pointer-events: none;
+    }
+    .search-field input {
+      width: 100%;
+      min-height: 46px;
+      padding: 0 72px 0 42px;
+      border-radius: 14px;
+      border: 0.5px solid rgb(var(--border));
+      background: rgb(var(--card));
+      color: rgb(var(--text));
+      font-size: 15px;
+      transition: border-color 0.16s ease, background-color 0.16s ease;
+    }
+    .search-field input::placeholder { color: rgb(var(--muted)); }
+    .search-field input:focus {
+      outline: none;
+      border-color: rgb(var(--accent));
+      background: rgb(var(--bg));
+      box-shadow: 0 0 0 3px rgb(var(--accent) / 0.14);
+    }
+    .search-right-slot {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .search-clear {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      border: none;
+      background: rgb(var(--subtle));
+      color: rgb(var(--text));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .search-clear[hidden] { display: none; }
+    .nf-kbd {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      padding: 2px 7px;
+      border-radius: 6px;
+      border: 0.5px solid rgb(var(--border));
+      background: rgb(var(--bg));
+      color: rgb(var(--muted));
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .chip {
+      min-height: 36px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 0.5px solid rgb(var(--border));
+      background: rgb(var(--card));
+      color: rgb(var(--text));
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .chip:hover {
+      background: rgb(var(--subtle));
+    }
+    .chip[aria-pressed="true"] {
+      background: rgb(var(--accent-fill));
+      color: rgb(var(--on-accent));
+      border-color: rgb(var(--accent-fill));
+    }
+
+    /* Grille Projets (Progressive jusqu'à Ultra-Wide) */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+      gap: 18px;
+    }
+    @media (min-width: 1536px) {
+      .projects-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    }
+    @media (min-width: 1920px) {
+      .projects-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+    }
+
+    .card {
+      --r-out: 20px;
+      --r-pad: 12px;
+      --r-b: 1px;
+      background: rgb(var(--card));
+      border: 0.5px solid rgb(var(--border));
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      position: relative;
+      cursor: pointer;
+    }
+    .card:hover {
+      border-color: rgb(var(--accent) / 0.45);
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+    .card h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 19px;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+    .card-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgb(var(--accent) / 0.12);
+      color: rgb(var(--accent));
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .card .yr {
+      color: rgb(var(--muted));
+      font-size: 13px;
+      margin: 0 0 12px;
+    }
+    .card .desc {
+      margin: 0 0 16px;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: rgb(var(--text) / 0.9);
+      flex: 1;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: auto;
+    }
+    .tags span {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: rgb(var(--bg));
+      border: 0.5px solid rgb(var(--border));
+      color: rgb(var(--muted));
+    }
+    .card-foot {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 0.5px solid rgb(var(--border) / 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: rgb(var(--accent));
+    }
+    .card-foot-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card-link {
+      text-decoration: none;
+      color: rgb(var(--muted));
+      font-weight: 500;
+      font-size: 12.5px;
+    }
+    .card-link:hover {
+      color: rgb(var(--accent));
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 20px;
+      background: rgb(var(--card));
+      border: 0.5px dashed rgb(var(--border));
+      color: rgb(var(--muted));
+    }
+    .empty-state p { margin: 0 0 14px; font-size: 15px; }
+
+    /* Skeleton discret pour synchro GitHub */
+    .skel-card {
+      --r-out: 20px;
+      background: rgb(var(--card));
+      border: 0.5px solid rgb(var(--border));
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .skel-line { border-radius: 8px; height: 14px; }
+
+    /* À propos / Parcours */
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (min-width: 1536px) {
+      .about-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    }
+    @media (max-width: 760px) {
+      .about-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .info-card {
+      --r-out: 20px;
+      background: rgb(var(--card));
+      border: 0.5px solid rgb(var(--border));
+      padding: 24px;
+    }
+    .info-card h3 {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    .info-card p {
+      margin: 0;
+      font-size: 15px;
+      color: rgb(var(--muted));
+      line-height: 1.62;
+    }
+    .stack-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .stack-list span {
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgb(var(--bg));
+      border: 0.5px solid rgb(var(--border));
+      color: rgb(var(--text));
+    }
+
+    /* Accordéon FAQ natif accessible (NojiFlow Modern Web Guidance) */
+    .nf-faq-list {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+    }
+    @media (min-width: 1280px) {
+      .nf-faq-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 40px;
+        align-items: start;
+      }
+    }
+    .nf-faq details {
+      border-bottom: 0.5px solid rgb(var(--border));
+    }
+    .nf-faq summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 4px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 15.5px;
+      min-height: 48px;
+    }
+    .nf-faq summary::-webkit-details-marker { display: none; }
+    .nf-faq summary::before {
+      content: "";
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(-45deg) scale(0.75);
+      opacity: 0.6;
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+    }
+    .nf-faq details[open] > summary::before {
+      transform: rotate(45deg) scale(0.75);
+      opacity: 1;
+    }
+    .nf-faq details p {
+      margin: 0 0 18px 24px;
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: rgb(var(--muted));
+    }
+    .nf-faq details::details-content {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      contain: layout;
+    }
+    .nf-faq details:not([open])::details-content { block-size: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .nf-faq details::details-content {
+        transition: block-size 0.22s ease-out, content-visibility 0.22s allow-discrete;
+      }
+    }
+
+    /* Section Contact */
+    .contact-panel {
+      --r-out: 22px;
+      --r-pad: 12px;
+      --r-b: 1px;
+      background: rgb(var(--card));
+      border: 0.5px solid rgb(var(--border));
+      padding: clamp(24px, 4vw, 38px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .contact-copy { max-width: 56ch; }
+    .contact-copy p {
+      margin: 10px 0 0;
+      font-size: 15.5px;
+      color: rgb(var(--muted));
+      line-height: 1.6;
+    }
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Pied de page */
+    .site-footer {
+      border-top: 0.5px solid rgb(var(--border) / 0.8);
+      padding-top: 24px;
+      padding-bottom: 84px;
+      font-size: 13px;
+      color: rgb(var(--muted));
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 24px;
+    }
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 16px;
+    }
+    .footer-meta strong { color: rgb(var(--text)); font-weight: 600; }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+    .footer-links a,
+    .footer-links button {
+      background: none;
+      border: none;
+      padding: 4px 0;
+      color: rgb(var(--muted));
+      font-size: 13px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .footer-links a:hover,
+    .footer-links button:hover {
+      color: rgb(var(--text));
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* =====================================================================
+       7. ACTIONS FLOTTANTES, MODALES UNIFIÉES (.nf-modal-sheet) & TOASTS
+    ===================================================================== */
+    #floating-actions {
+      position: fixed;
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      right: calc(16px + env(safe-area-inset-right, 0px));
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      pointer-events: none;
+    }
+    .float-btn {
+      pointer-events: auto;
+      min-height: 44px;
+      border-radius: 999px;
+      background: rgb(var(--card) / 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 0.5px solid rgb(var(--border));
+      color: rgb(var(--text));
+      box-shadow: 0 10px 28px -8px rgba(0, 0, 0, 0.22);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 0 14px;
+    }
+    .float-btn:hover { background: rgb(var(--subtle)); }
+    .float-btn.icon-only { width: 44px; padding: 0; }
+    .float-btn[hidden] { display: none; }
+    .float-btn svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .float-accent { color: rgb(var(--accent)); }
+    @media (max-width: 520px) {
+      .float-label { display: none; }
+      #floating-contact-btn { width: 44px; padding: 0; }
+    }
+
+    /* Modale unifiée */
+    #modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+      background: rgba(0, 0, 0, 0.48);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      overflow-y: auto;
+    }
+    html.dark #modal-backdrop { background: rgba(0, 0, 0, 0.72); }
+    #modal-backdrop[hidden] { display: none; }
+
+    .nf-modal-sheet {
+      --r-out: 22px;
+      --r-pad: 12px;
+      --r-b: 1px;
+      width: 100%;
+      max-width: 560px;
+      background: rgb(var(--bg));
+      color: rgb(var(--text));
+      border: 0.5px solid rgba(0, 0, 0, 0.13);
+      border-radius: 22px;
+      box-shadow: 0 24px 64px -16px rgba(0, 0, 0, 0.34), 0 4px 16px -4px rgba(0, 0, 0, 0.12);
+      overflow: hidden;
+      margin: auto;
+    }
+    html.dark .nf-modal-sheet {
+      background: rgb(var(--card));
+      border-color: rgba(255, 255, 255, 0.14);
+      box-shadow: 0 28px 72px -16px rgba(0, 0, 0, 0.7), 0 4px 18px -4px rgba(0, 0, 0, 0.45);
+    }
+    .modal-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 22px 14px;
+      border-bottom: 0.5px solid rgb(var(--border));
+    }
+    .modal-head h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+    }
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      border: 0.5px solid rgb(var(--border));
+      background: rgb(var(--card));
+      color: rgb(var(--text));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    html.dark .modal-close { background: rgb(var(--bg)); }
+    .modal-body {
+      padding: 18px 22px 22px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .modal-body p { margin: 0 0 14px; color: rgb(var(--muted)); }
+    .modal-body p strong { color: rgb(var(--text)); }
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .email-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 12px 10px 16px;
+      background: rgb(var(--card));
+      border: 0.5px solid rgb(var(--border));
+      margin-bottom: 14px;
+    }
+    html.dark .email-row { background: rgb(var(--bg)); }
+    .email-row code {
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      overflow-wrap: anywhere;
+    }
+
+    /* Toasts */
+    #toast-container {
+      position: fixed;
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      left: 16px;
+      z-index: 80;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      pointer-events: none;
+      max-width: calc(100vw - 32px);
+    }
+    .nf-toast-pill {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 16px;
+      border-radius: 16px;
+      font-size: 13.5px;
+      font-weight: 500;
+      background: rgb(var(--bg) / 0.96);
+      color: rgb(var(--text));
+      border: 0.5px solid rgba(0, 0, 0, 0.13);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 14px 36px -10px rgba(0, 0, 0, 0.24);
+    }
+    html.dark .nf-toast-pill {
+      background: rgb(var(--card) / 0.96);
+      border-color: rgba(255, 255, 255, 0.14);
+      box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.6);
+    }
+
+    /* =====================================================================
+       8. RÉDUCTION DES MOUVEMENTS & FEUILLE DE STYLE D'IMPRESSION (@media print)
+    ===================================================================== */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .nf-lift:hover { transform: none !important; }
+    }
+
+    @media print {
+      .site-header,
+      .nav-overlay,
+      #scroll-progress-bar,
+      #floating-actions,
+      #modal-backdrop,
+      #toast-container,
+      .kb-column,
+      .search-row,
+      .filter-chips,
+      .hero-actions,
+      .card-foot,
+      .contact-actions,
+      #faq {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11pt;
+      }
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 12pt 0 16pt;
+      }
+      .section-block {
+        padding: 14pt 0;
+        border-top: 1px solid #cccccc;
+      }
+      .card, .info-card, .contact-panel {
+        background: #ffffff !important;
+        border: 1px solid #cccccc !important;
+        page-break-inside: avoid;
+      }
+      .site-footer { padding-bottom: 12pt; }
+    }
+  </style>
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+  <div id="scroll-progress-bar" aria-hidden="true"></div>
 
-<nav id="navbar">
-  <a href="#accueil" class="nav-brand">J. Cardoso</a>
-  <div class="nav-right">
-    <div class="nav-links" id="nav-links">
-      <a href="#projets">Projets</a>
-      <a href="#apropos">À propos</a>
-      <a href="#contact">Contact</a>
+  <!-- En-tête sticky translucide -->
+  <header class="site-header" id="navbar">
+    <div class="nf-shell header-inner">
+      <a href="#accueil" class="nav-brand">
+        <span class="brand-mark" aria-hidden="true">JC</span>
+        <span>Jérémy Cardoso</span>
+      </a>
+
+      <div class="nav-right">
+        <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+          <a href="#projets">Projets</a>
+          <a href="#apropos">À propos</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Menu nuances éditoriales (Original, Papier, Calme, Gras) -->
+        <div class="theme-menu-wrap">
+          <button
+            id="appearance-btn"
+            type="button"
+            class="icon-btn nf-press"
+            aria-label="Choisir une nuance de thème"
+            aria-expanded="false"
+            aria-controls="theme-popover"
+            title="Nuances de thème"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"></path>
+            </svg>
+          </button>
+          <div id="theme-popover" class="theme-popover nf-concentric-outer" hidden role="region" aria-label="Nuances d'affichage">
+            <div class="theme-pop-title">Nuance éditoriale</div>
+            <div class="theme-grid" id="theme-variant-grid">
+              <button type="button" class="theme-opt nf-concentric-inner nf-press" data-variant="original" aria-pressed="false">
+                <span class="theme-swatch" style="background:#ffffff"></span>
+                <span>Original</span>
+              </button>
+              <button type="button" class="theme-opt nf-concentric-inner nf-press" data-variant="papier" aria-pressed="false">
+                <span class="theme-swatch" style="background:#f5f3ee"></span>
+                <span>Papier</span>
+              </button>
+              <button type="button" class="theme-opt nf-concentric-inner nf-press" data-variant="calme" aria-pressed="false">
+                <span class="theme-swatch" style="background:#f4e9d6"></span>
+                <span>Calme</span>
+              </button>
+              <button type="button" class="theme-opt nf-concentric-inner nf-press" data-variant="gras" aria-pressed="false">
+                <span class="theme-swatch" style="background:#121214"></span>
+                <span>Contraste</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bascule instantanée Clair / Sombre -->
+        <button
+          id="theme-toggle"
+          type="button"
+          class="icon-btn nf-press"
+          aria-label="Basculer entre le mode clair et le mode sombre"
+          title="Mode clair / sombre"
+        >
+          <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <!-- Menu burger mobile -->
+        <button
+          class="burger-btn nf-press"
+          id="burger"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
     </div>
-    <button id="theme" aria-label="Changer de thème">Mode sombre</button>
-    <button class="burger-btn" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
-      <span class="burger-line"></span>
-      <span class="burger-line"></span>
-      <span class="burger-line"></span>
+  </header>
+
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <!-- Hero + Clavier mécanique 3D -->
+    <section class="nf-shell hero" id="accueil" aria-labelledby="hero-title">
+      <div>
+        <div class="status-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          <span>Recherche de stage · Janvier–Février 2027</span>
+        </div>
+
+        <h1 id="hero-title">Jérémy Cardoso</h1>
+        <p class="hero-lead">
+          Étudiant en <strong>2<sup>e</sup> année de BUT Informatique</strong> à l’IUT de Bordeaux (Gradignan). Je développe des applications <strong>web, mobiles et logicielles</strong> en Java, C#, Python, SQL et JavaScript, avec une attention particulière portée à la qualité du code et à l’expérience utilisateur.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projets" class="btn-primary nf-press">
+            <span>Explorer les projets</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+          <button type="button" class="btn-secondary nf-press" data-open-contact>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>Me contacter</span>
+          </button>
+        </div>
+
+        <div class="hero-meta">
+          <div>
+            <strong>Formation</strong>
+            BUT Informatique · IUT de Bordeaux
+          </div>
+          <div>
+            <strong>Mobilité</strong>
+            Bordeaux, région parisienne &amp; Normandie
+          </div>
+          <div>
+            <strong>Disponibilité</strong>
+            Stage janv.–févr. 2027
+          </div>
+        </div>
+      </div>
+
+      <div class="kb-column">
+        <div class="kb-wrap">
+          <div class="kb nf-concentric-outer" role="group" aria-label="Clavier interactif : filtrer les projets par technologie ou ouvrir un profil">
+            <button type="button" class="key" data-lang="java" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 13h12v2a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"></path>
+                <path d="M17 14h1.5a2 2 0 0 1 0 4H16"></path>
+                <path d="M9 4c2 2-2 3 0 5M13 4c2 2-2 3 0 5"></path>
+              </svg>
+              <span>Java</span>
+            </button>
+
+            <button type="button" class="key" data-lang="c#" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"></path>
+                <path d="M14.5 9.5a3.5 3.5 0 1 0 0 5"></path>
+              </svg>
+              <span>C#</span>
+            </button>
+
+            <button type="button" class="key" data-lang="js" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="2"></rect>
+                <path d="M12 10v5a1.5 1.5 0 0 1-3 0M14.5 15.5c.6.8 3 1 3-.7 0-1.8-3-1.3-3-3 0-1.6 2.3-1.6 3-.7"></path>
+              </svg>
+              <span>JS</span>
+            </button>
+
+            <button type="button" class="key" data-lang="python" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3H9a3 3 0 0 0-3 3v3h6v1H5.5A2.5 2.5 0 0 0 3 12.5v1A2.5 2.5 0 0 0 5.5 16H7"></path>
+                <path d="M12 21h3a3 3 0 0 0 3-3v-3h-6v-1h6.5a2.5 2.5 0 0 0 2.5-2.5v-1A2.5 2.5 0 0 0 18.5 8H17"></path>
+                <path d="M9.5 6h.01M14.5 18h.01"></path>
+              </svg>
+              <span>Python</span>
+            </button>
+
+            <button type="button" class="key" data-lang="sql" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="6" rx="7" ry="3"></ellipse>
+                <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"></path>
+              </svg>
+              <span>SQL</span>
+            </button>
+
+            <button type="button" class="key" data-lang="linux" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="4 17 10 11 4 5"></polyline>
+                <line x1="12" y1="19" x2="20" y2="19"></line>
+              </svg>
+              <span>Linux</span>
+            </button>
+
+            <a class="key key-ext" href="https://github.com/Striploos" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub Striploos">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a class="key key-ext" href="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso" target="_blank" rel="noopener noreferrer" aria-label="Profil GitLab IUT de Bordeaux">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 21L3 14l2-7 2.5 6h9L19 7l2 7z"></path>
+              </svg>
+              <span>GitLab</span>
+            </a>
+
+            <a class="key key-ext" href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-cardoso-0615a4387/" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn de Jérémy Cardoso">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="2.5"></rect>
+                <path d="M8 10.5V16M8 7.8h.01M11.5 16v-3.5a2 2 0 0 1 4 0V16M11.5 10.5V16"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+        <p class="kb-caption">Appuyez sur une touche technologique pour filtrer les projets, ou ouvrez directement un profil.</p>
+      </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="section-block" aria-labelledby="projets-heading">
+      <div class="nf-shell">
+        <div class="section-head">
+          <div>
+            <h2 id="projets-heading">Projets</h2>
+            <p class="section-sub">Sélection de réalisations académiques, personnelles et dépôts publics GitHub.</p>
+          </div>
+          <div class="sync-status" id="projects-count" aria-live="polite">5 projets affichés</div>
+        </div>
+
+        <div class="search-row">
+          <div class="search-field">
+            <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              id="q"
+              type="search"
+              placeholder="Rechercher un projet, une technologie…"
+              aria-label="Rechercher un projet"
+              autocomplete="off"
+            />
+            <div class="search-right-slot">
+              <button type="button" id="search-clear" class="search-clear nf-press" hidden aria-label="Effacer la recherche">✕</button>
+              <kbd class="nf-kbd" aria-hidden="true">/</kbd>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-chips" role="group" aria-label="Filtrer par technologie">
+          <button type="button" class="chip nf-press" data-chip="all" aria-pressed="true">Tous</button>
+          <button type="button" class="chip nf-press" data-chip="java" aria-pressed="false">Java</button>
+          <button type="button" class="chip nf-press" data-chip="c#" aria-pressed="false">C#</button>
+          <button type="button" class="chip nf-press" data-chip="js" aria-pressed="false">JavaScript</button>
+          <button type="button" class="chip nf-press" data-chip="python" aria-pressed="false">Python</button>
+          <button type="button" class="chip nf-press" data-chip="sql" aria-pressed="false">SQL</button>
+          <button type="button" class="chip nf-press" data-chip="linux" aria-pressed="false">Linux</button>
+        </div>
+
+        <div class="projects-grid" id="grid">
+          <article
+            class="card nf-concentric-outer nf-lift nf-stagger"
+            style="--stagger-i:0"
+            tabindex="0"
+            data-l="js linux"
+            data-repo="nojiflow"
+            data-title="NojiFlow"
+            data-meta="2026 · Projet perso · Web, iOS, Android & Desktop"
+            data-summary="Application complète de flashcards et répétition espacée (SRS) multiplateforme avec synchronisation Firebase temps réel, mode hors-ligne, widgets natifs iOS/Android, génération IA sécurisée et 30 langues."
+            data-url="https://github.com/Striploos/nojiflow"
+            data-demo="https://striploos.github.io/nojiflow/"
+          >
+            <div class="card-top">
+              <h3>NojiFlow</h3>
+              <span class="card-badge">Phare</span>
+            </div>
+            <p class="yr">2026 · Projet perso · Multiplateforme</p>
+            <p class="desc">Application de flashcards et répétition espacée (SRS) disponible sur Web/PWA, iOS, Android, Linux, macOS et Windows, avec synchro cloud Firebase et widgets natifs.</p>
+            <div class="tags">
+              <span>JavaScript</span><span>PWA</span><span>Capacitor</span><span>Electron</span><span>Firebase</span>
+            </div>
+            <div class="card-foot">
+              <span>Voir les détails</span>
+              <div class="card-foot-links">
+                <a class="card-link" href="https://striploos.github.io/nojiflow/" target="_blank" rel="noopener noreferrer">Ouvrir ↗</a>
+                <a class="card-link" href="https://github.com/Striploos/nojiflow" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card nf-concentric-outer nf-lift nf-stagger"
+            style="--stagger-i:1"
+            tabindex="0"
+            data-l="java"
+            data-repo="biosphere"
+            data-title="Biosphère"
+            data-meta="2026 · Équipe de 2 · BUT Informatique"
+            data-summary="Développement d'une IA décisionnelle capable de s'affronter sur un jeu de plateau stratégique, reposant sur des arbres de recherche sur 3 niveaux, des heuristiques d'évaluation et une couverture de tests unitaires."
+            data-url="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso"
+          >
+            <div class="card-top">
+              <h3>Biosphère</h3>
+            </div>
+            <p class="yr">2026 · Équipe de 2</p>
+            <p class="desc">IA décisionnelle capable de s’affronter sur un jeu de plateau, avec arbres de recherche sur 3 niveaux et tests unitaires.</p>
+            <div class="tags">
+              <span>Java</span><span>Algorithmique</span><span>Tests unitaires</span>
+            </div>
+            <div class="card-foot">
+              <span>Voir les détails</span>
+              <div class="card-foot-links">
+                <a class="card-link" href="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso" target="_blank" rel="noopener noreferrer">GitLab ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card nf-concentric-outer nf-lift nf-stagger"
+            style="--stagger-i:2"
+            tabindex="0"
+            data-l="c# python sql"
+            data-repo="applicationvisu"
+            data-title="Application Visu"
+            data-meta="2026 · Équipe de 6 · BUT Informatique"
+            data-summary="Plateforme d'analyse et de visualisation de données conçue en équipe de 6 : modélisation relationnelle SQL, scripts de traitement Python et interface graphique C#. Gestion de projet structurée avec Gantt et PBS/WBS."
+            data-url="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso"
+          >
+            <div class="card-top">
+              <h3>Application Visu</h3>
+            </div>
+            <p class="yr">2026 · Équipe de 6</p>
+            <p class="desc">Analyse et visualisation de données : modélisation SQL, traitement Python, affichage C#. Projet piloté avec Gantt et PBS/WBS.</p>
+            <div class="tags">
+              <span>C#</span><span>Python</span><span>SQL</span>
+            </div>
+            <div class="card-foot">
+              <span>Voir les détails</span>
+              <div class="card-foot-links">
+                <a class="card-link" href="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso" target="_blank" rel="noopener noreferrer">GitLab ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card nf-concentric-outer nf-lift nf-stagger"
+            style="--stagger-i:3"
+            tabindex="0"
+            data-l="js linux"
+            data-repo="pixelwar"
+            data-title="Pixel War"
+            data-meta="2026 · Projet perso · GitHub"
+            data-summary="Application web multijoueur interactive inspirée de r/place : rendu de grille temps réel, API REST construite avec Node.js et Express, persistance et sauvegarde automatique de l'état."
+            data-url="https://github.com/Striploos"
+          >
+            <div class="card-top">
+              <h3>Pixel War</h3>
+            </div>
+            <p class="yr">2026 · Projet perso · GitHub</p>
+            <p class="desc">Application web multijoueur interactive en temps réel avec rendu de grille, API REST sous Node.js/Express et sauvegarde automatique.</p>
+            <div class="tags">
+              <span>JavaScript</span><span>Node.js</span><span>Express</span><span>HTML5</span><span>CSS3</span>
+            </div>
+            <div class="card-foot">
+              <span>Voir les détails</span>
+              <div class="card-foot-links">
+                <a class="card-link" href="https://github.com/Striploos" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="card nf-concentric-outer nf-lift nf-stagger"
+            style="--stagger-i:4"
+            tabindex="0"
+            data-l="js"
+            data-repo="domotique"
+            data-title="Dashboard Domotique IoT"
+            data-meta="2026 · Projet perso · GitHub"
+            data-summary="Système domotique embarqué sous Arduino relié en temps réel à Firebase Realtime Database, piloté à distance depuis une interface web dédiée."
+            data-url="https://github.com/Striploos"
+          >
+            <div class="card-top">
+              <h3>Dashboard Domotique IoT</h3>
+            </div>
+            <p class="yr">2026 · Projet perso · GitHub</p>
+            <p class="desc">Système domotique embarqué sous Arduino synchronisé avec Firebase Realtime Database et piloté via une interface web temps réel.</p>
+            <div class="tags">
+              <span>JavaScript</span><span>Arduino</span><span>Firebase</span><span>HTML5</span><span>CSS3</span>
+            </div>
+            <div class="card-foot">
+              <span>Voir les détails</span>
+              <div class="card-foot-links">
+                <a class="card-link" href="https://github.com/Striploos" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Skeleton discret affiché uniquement pendant la synchro API GitHub -->
+          <div id="github-skeleton" class="skel-card nf-concentric-outer" aria-hidden="true">
+            <div class="nf-skel skel-line" style="width:58%;height:20px"></div>
+            <div class="nf-skel skel-line" style="width:36%;height:12px"></div>
+            <div class="nf-skel skel-line" style="width:100%"></div>
+            <div class="nf-skel skel-line" style="width:82%"></div>
+            <div style="display:flex;gap:8px;margin-top:auto">
+              <div class="nf-skel skel-line" style="width:68px;height:22px"></div>
+              <div class="nf-skel skel-line" style="width:54px;height:22px"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="none" class="empty-state" role="status">
+          <p>Aucun projet ne correspond à ces critères pour le moment.</p>
+          <button type="button" id="reset-filters-btn" class="btn-secondary nf-press">Réinitialiser les filtres</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section À propos & Hors écran -->
+    <section id="apropos" class="section-block" aria-labelledby="apropos-heading">
+      <div class="nf-shell">
+        <div class="section-head">
+          <div>
+            <h2 id="apropos-heading">À propos</h2>
+            <p class="section-sub">Méthode de travail, environnement technique et centres d’intérêt.</p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <article class="info-card nf-concentric-outer">
+            <h3>Travail en équipe &amp; rigueur</h3>
+            <p>Rigueur, organisation et travail en équipe : des projets menés à deux comme à six m’ont appris à répartir les tâches, tenir un planning (Gantt, PBS/WBS), écrire des tests unitaires et livrer des interfaces soignées.</p>
+          </article>
+
+          <article class="info-card nf-concentric-outer">
+            <h3>Environnement technique</h3>
+            <p>Habitué au développement multiplateforme, aux bases relationnelles, aux API REST ainsi qu’à l’intégration continue et aux audits de sécurité statiques.</p>
+            <div class="stack-list">
+              <span>Java</span><span>C#</span><span>Python</span><span>JavaScript</span><span>SQL</span><span>Node.js</span><span>Firebase</span><span>Linux</span><span>Git</span>
+            </div>
+          </article>
+
+          <article class="info-card nf-concentric-outer">
+            <h3>Hors écran</h3>
+            <p>Skateboard, montage vidéo (vlogs tournés au Canon M50), course à pied et voyages — autant de terrains où la persévérance et le sens du rythme rejoignent le développement logiciel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section FAQ Recruteurs (Accordéon natif accessible) -->
+    <section id="faq" class="section-block nf-faq" aria-labelledby="faq-heading">
+      <div class="nf-shell">
+        <div class="section-head">
+          <div>
+            <h2 id="faq-heading">Questions fréquentes</h2>
+            <p class="section-sub">Informations pratiques pour les recruteurs et équipes techniques.</p>
+          </div>
+        </div>
+
+        <div class="nf-faq-list">
+          <details>
+            <summary>Quelle est la période de stage recherchée ?</summary>
+            <p>Je recherche un stage en développement logiciel, web ou applicatif sur la période <strong>janvier–février 2027</strong>, dans le cadre de ma 2<sup>e</sup> année de BUT Informatique à l’IUT de Bordeaux (Gradignan).</p>
+          </details>
+          <details>
+            <summary>Quelles technologies maîtrisez-vous au quotidien ?</summary>
+            <p>Java, C#, Python, SQL, JavaScript (Node.js, Express, PWA, Electron, Capacitor), HTML5/CSS3, Firebase ainsi que les environnements Linux et les workflows CI/CD GitHub Actions.</p>
+          </details>
+          <details>
+            <summary>Quelle est votre mobilité géographique ?</summary>
+            <p>Basé à Gradignan (métropole bordelaise), je suis disponible sur la <strong>région de Bordeaux</strong>, en <strong>région parisienne</strong> et en <strong>Normandie</strong>, en présentiel, hybride ou télétravail selon l’organisation de l’équipe.</p>
+          </details>
+          <details>
+            <summary>Où consulter du code en production et vos dépôts récents ?</summary>
+            <p>Mes projets personnels — dont l’application multiplateforme <strong>NojiFlow</strong> — sont accessibles en open-source sur <a href="https://github.com/Striploos" target="_blank" rel="noopener noreferrer">GitHub</a>, et mes travaux universitaires sur <a href="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso" target="_blank" rel="noopener noreferrer">GitLab</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section-block" aria-labelledby="contact-heading">
+      <div class="nf-shell">
+        <div class="contact-panel nf-concentric-outer">
+          <div class="contact-copy">
+            <h2 id="contact-heading">Discutons de votre projet ou d’un stage</h2>
+            <p>Je cherche un stage en développement pour <strong>janvier–février 2027</strong> (disponible sur Bordeaux, la région parisienne et la Normandie). Retrouvez-moi sur LinkedIn, parcourez mon code sur GitHub et GitLab, ou écrivez-moi directement par e-mail.</p>
+          </div>
+          <div class="contact-actions">
+            <button type="button" id="copy-email-inline" class="btn-primary nf-press" data-copy-email>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copier l’e-mail</span>
+            </button>
+            <a class="btn-secondary nf-press" href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-cardoso-0615a4387/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="btn-secondary nf-press" href="https://github.com/Striploos" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="btn-secondary nf-press" href="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso" target="_blank" rel="noopener noreferrer">GitLab ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page éditorial -->
+  <footer class="site-footer">
+    <div class="nf-shell footer-inner">
+      <div class="footer-meta">
+        <strong>© 2026 Jérémy Cardoso</strong>
+        <span>Dernière mise à jour : <time datetime="2026-12-14">14 décembre 2026</time></span>
+      </div>
+      <nav class="footer-links" aria-label="Informations légales et contact">
+        <button type="button" data-open-contact>Contact</button>
+        <button type="button" data-open-privacy>Confidentialité &amp; RGPD</button>
+        <a href="privacy.html" target="_blank" rel="noopener noreferrer">Page légale</a>
+        <a href="https://github.com/Striploos/portfolio-jeremy-cardoso" target="_blank" rel="noopener noreferrer">Code source</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Actions flottantes discrètes : Remonter en haut + Contact -->
+  <div id="floating-actions">
+    <button
+      id="back-to-top-btn"
+      type="button"
+      class="float-btn icon-only nf-press"
+      hidden
+      aria-label="Remonter en haut de la page"
+      title="Remonter en haut"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+    <button
+      id="floating-contact-btn"
+      type="button"
+      class="float-btn nf-press"
+      hidden
+      data-open-contact
+      aria-label="Ouvrir les coordonnées de contact"
+      title="Contacter Jérémy Cardoso"
+    >
+      <svg class="float-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span class="float-label">Contact</span>
     </button>
   </div>
-</nav>
 
-<!-- Voile assombrissant sous le menu -->
-<div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
-
-<header class="hero" id="accueil">
-  <div>
-    <h1>JÉRÉMY<br>CARDOSO</h1>
-    <p class="sub">Étudiant en 2<sup>eme</sup> année de BUT Informatique, Gradignan</p>
-    <p class="goal">Recherche de stage en développement – janvier-février 2027</p>
+  <!-- Conteneur de modales unifié (.nf-modal-sheet) -->
+  <div id="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-container" class="nf-modal-sheet"></div>
   </div>
-  <div class="kb-wrap">
-    <div class="kb" role="group" aria-label="Filtrer les projets par technologie">
-      <button class="key" data-lang="java" style="--c:#ffb347" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13h12v2a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 14h1.5a2 2 0 0 1 0 4H16"/><path d="M9 4c2 2-2 3 0 5M13 4c2 2-2 3 0 5"/></svg>
-        <span>Java</span>
-      </button>
-      <button class="key" data-lang="c#" style="--c:#c46bff" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"/><path d="M14.5 9.5a3.5 3.5 0 1 0 0 5"/></svg>
-        <span>C#</span>
-      </button>
-      <button class="key" data-lang="js" style="--c:#ffd84d" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M12 10v5a1.5 1.5 0 0 1-3 0M14.5 15.5c.6.8 3 1 3-.7 0-1.8-3-1.3-3-3 0-1.6 2.3-1.6 3-.7"/></svg>
-        <span>JS</span>
-      </button>
-      <button class="key" data-lang="python" style="--c:#6aa8ff" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3H9a3 3 0 0 0-3 3v3h6v1H5.5A2.5 2.5 0 0 0 3 12.5v1A2.5 2.5 0 0 0 5.5 16H7"/><path d="M12 21h3a3 3 0 0 0 3-3v-3h-6v-1h6.5a2.5 2.5 0 0 0 2.5-2.5v-1A2.5 2.5 0 0 0 18.5 8H17"/><path d="M9.5 6h.01M14.5 18h.01"/></svg>
-        <span>Python</span>
-      </button>
-      <button class="key" data-lang="sql" style="--c:#ff6bd6" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
-        <span>SQL</span>
-      </button>
-      <button class="key" data-lang="linux" style="--c:#ffb347" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2.2 0-3 2-3 4 0 1.5-.5 2.3-1.5 4C6.4 13 6 15 6 16.5 6 19 8.5 21 12 21s6-2 6-4.5c0-1.500-.4-3.500-1.500-5.500-1-1.700-1.500-2.500-1.500-4 0-2-.8-4-3-4z"/><path d="M10.500 7.500h.01M13.500 7.500h.01M10.500 10c.8.600 2.200.600 3 0"/></svg>
-        <span>Linux</span>
-      </button>
-      <a class="key" href="https://github.com/Striploos" target="_blank" rel="noopener" style="--c:#c46bff">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.500 20v-3c-3 .6-3.500-1.500-4-2.500M9.500 20v-3c0-1 .2-1.500.5-2-2.500-.3-4-1.300-4-4.500 0-1 .4-2 1-2.700-.2-.8 0-1.800.2-2.300 0 0 1 .1 2.300 1.100a8 8 0 0 1 5 0c1.300-1 2.300-1.100 2.300-1.100.3.500.4 1.500.2 2.300.6.700 1 1.700 1 2.700 0 3.200-1.500 4.200-4 4.500.3.500.5 1 .5 2v3"/></svg>
-        <span>GitHub</span>
-      </a>
-      <a class="key" href="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso" target="_blank" rel="noopener" style="--c:#ff7a5c">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21L3 14l2-7 2.500 6h9L19 7l2 7z"/></svg>
-        <span>GitLab</span>
-      </a>
-      <a class="key" href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-cardoso-0615a4387/" target="_blank" rel="noopener" style="--c:#4da3ff" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M8 10.5V16M8 7.8h.01M11.500 16v-3.500a2 2 0 0 1 4 0V16M11.500 10.500V16"/></svg>
-        <span>LinkedIn</span>
-      </a>
-    </div>
-  </div>
-</header>
-<div class="scroll">SCROLL ↓</div>
 
-<section id="projets">
-  <h2>Projets</h2>
-  <div class="bar"><input id="q" type="search" placeholder="Rechercher un projet" aria-label="Rechercher"></div>
-  <div id="badge" hidden><span class="chip on-b">Filtre actif : <b id="bl"></b></span> <button class="chip" id="clr" aria-label="Retirer le filtre">✕</button></div>
-  <div class="grid" id="grid">
-    <article class="card" data-l="java" data-repo="biosphere">
-      <h3>Biosphère</h3>
-      <p class="yr">2026 · équipe de 2</p>
-      <p>IA décisionnelle capable de s'affronter sur un jeu de plateau, avec arbres de recherche sur 3 niveaux.</p>
-      <div class="tags"><span>Java</span><span>Algorithmique</span><span>Tests unitaires</span></div>
-    </article>
-    <article class="card" data-l="c# python sql" data-repo="applicationvisu">
-      <h3>Application Visu</h3>
-      <p class="yr">2026 · équipe de 6</p>
-      <p>Analyse et visualisation de données : modélisation SQL, traitement Python, affichage C#. Projet piloté avec Gantt et PBS/WBS.</p>
-      <div class="tags"><span>C#</span><span>Python</span><span>SQL</span></div>
-    </article>
-    <article class="card" data-l="js linux" data-repo="pixelwar">
-      <h3>Pixel War</h3>
-      <p class="yr">2026 · Projet perso · GitHub</p>
-      <p>Application web multijoueur interactive en temps réel avec rendu de grille, API REST sous Node.js/Express et sauvegarde automatique.</p>
-      <div class="tags"><span>JavaScript</span><span>Node.js</span><span>Express</span><span>HTML5</span><span>CSS3</span></div>
-    </article>  
-    <article class="card" data-l="js" data-repo="domotique">
-      <h3>Dashboard Domotique IoT</h3>
-      <p class="yr">2026 · Projet perso · GitHub</p>
-      <p>Système domotique embarqué sous Arduino synchronisé avec Firebase Realtime Database et piloté via une interface web temps réel.</p>
-      <div class="tags"><span>JavaScript</span><span>Arduino</span><span>Firebase</span><span>HTML5</span><span>CSS3</span></div>
-    </article>
-  </div>
-  <p id="none">Aucun projet ne correspond pour le moment.</p>
-</section>
+  <!-- Conteneur de notifications toast -->
+  <div id="toast-container" aria-live="polite"></div>
 
-<section id="apropos" class="two">
-  <div><h2>À propos</h2><p>Rigueur, organisation et travail en équipe : des projets menés à deux comme à six m'ont appris à répartir les tâches et à tenir un planning.</p></div>
-  <div><h2>Hors écran</h2><p>Skateboard, montage vidéo (vlogs au Canon M50), course à pied et voyages.</p></div>
-</section>
+  <script>
+    (function () {
+      'use strict';
 
-<section id="contact"><h2>Contact</h2><p>Je cherche un stage de développement en janvier-février 2027. Retrouvez moi sur <a href="https://www.linkedin.com/in/j%C3%A9r%C3%A9my-cardoso-0615a4387/" target="_blank" rel="noopener">LinkedIn</a>. Retrouvez mon code sur <a href="https://github.com/Striploos" target="_blank" rel="noopener">GitHub</a> et <a href="https://gitlab-ce.iut.u-bordeaux.fr/jecardoso" target="_blank" rel="noopener">GitLab</a>.</p></section>
-<footer>© 2026 Jérémy Cardoso</footer>
+      const CONTACT_EMAIL = 'jeremy.cardoso@icloud.com';
+      const GITHUB_USER = 'Striploos';
+      const EXCLUDED_REPOS = new Set(['flutter_aeroponie_app', 'portfolio-jeremy-cardoso']);
 
-<script>
-/* Thème clair / sombre */
-const root = document.documentElement;
-const btnTheme = document.getElementById('theme');
+      const root = document.documentElement;
+      const metaThemeColor = document.getElementById('meta-theme-color');
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const iconMoon = document.getElementById('icon-moon');
+      const iconSun = document.getElementById('icon-sun');
+      const appearanceBtn = document.getElementById('appearance-btn');
+      const themePopover = document.getElementById('theme-popover');
+      const variantButtons = [...document.querySelectorAll('[data-variant]')];
 
-function setTheme(t){
-  root.dataset.theme = t;
-  btnTheme.textContent = t === 'dark' ? 'Mode clair' : 'Mode sombre';
-  try { localStorage.setItem('theme', t); } catch(e){}
-}
+      const burger = document.getElementById('burger');
+      const navLinks = document.getElementById('nav-links');
+      const navOverlay = document.getElementById('nav-overlay');
+      const navbar = document.getElementById('navbar');
 
-let saved = null;
-try { saved = localStorage.getItem('theme'); } catch(e){}
-setTheme(saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
-btnTheme.onclick = () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+      const grid = document.getElementById('grid');
+      const searchInput = document.getElementById('q');
+      const searchClear = document.getElementById('search-clear');
+      const emptyState = document.getElementById('none');
+      const resetFiltersBtn = document.getElementById('reset-filters-btn');
+      const countLabel = document.getElementById('projects-count');
+      const kbKeys = [...document.querySelectorAll('button.key[data-lang]')];
+      const filterChips = [...document.querySelectorAll('.chip[data-chip]')];
 
-/* Gestion du Menu Burger Mobile avec Navigation Fixe */
-const burger = document.getElementById('burger');
-const navLinks = document.getElementById('nav-links');
-const navOverlay = document.getElementById('nav-overlay');
-const navbar = document.getElementById('navbar');
+      const scrollBar = document.getElementById('scroll-progress-bar');
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      const floatingContactBtn = document.getElementById('floating-contact-btn');
+      const modalBackdrop = document.getElementById('modal-backdrop');
+      const modalContainer = document.getElementById('modal-container');
+      const toastContainer = document.getElementById('toast-container');
 
-function toggleMenu(forceOpen){
-  const willOpen = forceOpen !== undefined ? forceOpen : !navLinks.classList.contains('open');
-  navLinks.classList.toggle('open', willOpen);
-  navOverlay.classList.toggle('open', willOpen);
-  navbar.classList.toggle('menu-open', willOpen);
-  burger.setAttribute('aria-expanded', willOpen);
-  burger.setAttribute('aria-label', willOpen ? 'Fermer le menu' : 'Ouvrir le menu');
-  
-  // Bloque le défilement de la page quand le menu est ouvert
-  document.body.style.overflow = willOpen ? 'hidden' : '';
-}
+      let activeLang = null;
+      let activeTrigger = null;
+      let modalCloseTimer = null;
+      let popoverCloseTimer = null;
 
-burger.addEventListener('click', (e) => {
-  e.stopPropagation();
-  toggleMenu();
-});
-
-// Clic sur l'overlay assombrissant pour fermer
-navOverlay.addEventListener('click', () => toggleMenu(false));
-
-// Clic sur un lien de navigation pour fermer
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => toggleMenu(false));
-});
-
-// Touche Échap pour fermer
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && navLinks.classList.contains('open')) {
-    toggleMenu(false);
-    burger.focus();
-  }
-});
-
-/* Filtrage des projets */
-const grid = document.getElementById('grid');
-let cards = [...document.querySelectorAll('.card')];
-const q = document.getElementById('q');
-const keys = [...document.querySelectorAll('button.key')];
-const badge = document.getElementById('badge');
-let lang = null;
-
-function apply(){
-  const s = q.value.toLowerCase();
-  let n = 0;
-  cards.forEach(c => {
-    const ok = c.textContent.toLowerCase().includes(s) && (!lang || c.dataset.l.split(' ').includes(lang));
-    c.style.display = ok ? '' : 'none';
-    if(ok) n++;
-  });
-  document.getElementById('none').style.display = n ? 'none' : 'block';
-  badge.hidden = !lang;
-  if(lang) {
-    const activeBtn = keys.find(k => k.dataset.lang === lang);
-    document.getElementById('bl').textContent = activeBtn ? activeBtn.textContent.trim() : '';
-  }
-}
-
-keys.forEach(k => k.onclick = () => {
-  lang = lang === k.dataset.lang ? null : k.dataset.lang;
-  keys.forEach(x => x.setAttribute('aria-pressed', x === k && !!lang));
-  apply();
-});
-
-document.getElementById('clr').onclick = () => {
-  lang = null;
-  keys.forEach(x => x.setAttribute('aria-pressed', 'false'));
-  apply();
-};
-
-q.oninput = apply;
-
-/* Synchronisation automatique des dépôts GitHub (hors flutter_aeroponie_app) */
-function normalizeRepoName(name){
-  return (name || '').toLowerCase().replace(/[-_\s]/g, '').replace(/main\$/, '');
-}
-
-function mapGitHubLangToKeys(ghLang, topics = [], name = '', desc = ''){
-  const raw = `${ghLang || ''} ${topics.join(' ')} ${name} ${desc}`.toLowerCase();
-  const mapped = new Set();
-  if (raw.includes('java') && !raw.includes('javascript')) mapped.add('java');
-  if (raw.includes('c#') || raw.includes('csharp') || raw.includes('dotnet')) mapped.add('c#');
-  if (raw.includes('javascript') || raw.includes('typescript') || raw.includes('html') || raw.includes('css') || raw.includes('node') || raw.includes('react') || raw.includes('expo') || raw.includes('vue')) mapped.add('js');
-  if (raw.includes('python')) mapped.add('python');
-  if (raw.includes('sql') || raw.includes('database') || raw.includes('sqlite') || raw.includes('postgres') || raw.includes('mysql')) mapped.add('sql');
-  if (raw.includes('linux') || raw.includes('shell') || raw.includes('bash') || ghLang === 'C' || ghLang === 'C++' || ghLang === 'Shell') mapped.add('linux');
-  return mapped.size ? [...mapped].join(' ') : 'js';
-}
-
-function formatRepoTitle(name){
-  return name
-    .replace(/[-_]+/g, ' ')
-    .replace(/\b\w/g, l => l.toUpperCase());
-}
-
-async function syncGitHubRepos(){
-  try {
-    const res = await fetch('https://api.github.com/users/Striploos/repos?per_page=100&sort=updated');
-    if (!res.ok) return;
-    const repos = await res.json();
-    if (!Array.isArray(repos)) return;
-
-    const existingKeys = new Set(
-      cards.map(c => normalizeRepoName(c.dataset.repo || c.querySelector('h3')?.textContent))
-    );
-
-    repos.forEach(repo => {
-      if (!repo || !repo.name) return;
-      // Exclusion explicite de flutter_aeroponie_app
-      if (repo.name.toLowerCase() === 'flutter_aeroponie_app') return;
-
-      const norm = normalizeRepoName(repo.name);
-      const isAlreadyPresent = [...existingKeys].some(k => k && (norm.includes(k) || k.includes(norm)));
-      if (isAlreadyPresent) return;
-
-      existingKeys.add(norm);
-
-      const year = repo.created_at ? new Date(repo.created_at).getFullYear() : '2026';
-      const dataL = mapGitHubLangToKeys(repo.language, repo.topics || [], repo.name, repo.description);
-      const tags = [];
-      if (repo.language) tags.push(repo.language);
-      if (Array.isArray(repo.topics)) {
-        repo.topics.slice(0, 3).forEach(t => {
-          if (!tags.some(x => x.toLowerCase() === t.toLowerCase())) tags.push(t);
-        });
+      /* ===================================================================
+         1. UTILITAIRES SÉCURISÉS (URL, UTM, TOAST, PRESSE-PAPIERS)
+      =================================================================== */
+      function safeExternalUrl(raw) {
+        if (typeof raw !== 'string') return '';
+        const trimmed = raw.trim();
+        if (!trimmed) return '';
+        try {
+          const u = new URL(trimmed);
+          if (u.protocol !== 'https:') return '';
+          return u.href;
+        } catch (e) {
+          return '';
+        }
       }
-      if (!tags.length) tags.push('GitHub');
 
-      const article = document.createElement('article');
-      article.className = 'card';
-      article.dataset.l = dataL;
-      article.dataset.repo = norm;
+      // Conservation des paramètres UTM en sessionStorage (sans cookie)
+      (function preserveUtm() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach((k) => {
+            const val = params.get(k);
+            if (val) sessionStorage.setItem('pf_' + k, val.slice(0, 120));
+          });
+        } catch (e) {
+          // Ignorer si sessionStorage indisponible
+        }
+      })();
 
-      const h3 = document.createElement('h3');
-      h3.textContent = formatRepoTitle(repo.name);
+      function showToast(message) {
+        const pill = document.createElement('div');
+        pill.className = 'nf-toast-pill animate-toast';
 
-      const yr = document.createElement('p');
-      yr.className = 'yr';
-      yr.textContent = `${year} · Projet GitHub`;
+        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        svg.setAttribute('width', '16');
+        svg.setAttribute('height', '16');
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.setAttribute('fill', 'none');
+        svg.setAttribute('stroke', 'currentColor');
+        svg.setAttribute('stroke-width', '2.4');
+        svg.setAttribute('stroke-linecap', 'round');
+        svg.setAttribute('stroke-linejoin', 'round');
+        svg.style.color = 'rgb(var(--accent))';
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', 'M20 6L9 17l-5-5');
+        path.setAttribute('class', 'nf-check-path');
+        svg.appendChild(path);
 
-      const desc = document.createElement('p');
-      desc.textContent = repo.description || 'Projet disponible sur mon dépôt GitHub Striploos.';
+        const text = document.createElement('span');
+        text.textContent = message;
 
-      const tagsDiv = document.createElement('div');
-      tagsDiv.className = 'tags';
-      tags.forEach(t => {
-        const span = document.createElement('span');
-        span.textContent = t;
-        tagsDiv.appendChild(span);
+        pill.append(svg, text);
+        toastContainer.appendChild(pill);
+        window.setTimeout(() => {
+          pill.style.opacity = '0';
+          pill.style.transition = 'opacity 0.16s ease';
+          window.setTimeout(() => pill.remove(), 170);
+        }, 2600);
+      }
+
+      async function copyEmail(buttonEl) {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(CONTACT_EMAIL);
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = CONTACT_EMAIL;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            ta.remove();
+          }
+          showToast('Adresse e-mail copiée dans le presse-papiers');
+          if (buttonEl) {
+            const label = buttonEl.querySelector('span');
+            if (label) {
+              const prev = label.textContent;
+              label.textContent = 'Copié';
+              window.setTimeout(() => {
+                label.textContent = prev;
+              }, 1600);
+            }
+          }
+        } catch (e) {
+          showToast('E-mail : ' + CONTACT_EMAIL);
+        }
+      }
+
+      /* ===================================================================
+         2. GESTION DES 8 THÈMES CLAIR / SOMBRE & POPOVER NUANCES
+      =================================================================== */
+      const THEME_BG_META = {
+        light: { original: '#ffffff', papier: '#f5f3ee', calme: '#f4e9d6', gras: '#ffffff' },
+        dark: { original: '#000000', papier: '#141311', calme: '#14110e', gras: '#000000' },
+      };
+
+      function syncThemeUi(animateIcon) {
+        const isDark = root.classList.contains('dark');
+        if (animateIcon) {
+          const shown = isDark ? iconSun : iconMoon;
+          shown.classList.remove('nf-icon-swap');
+          void shown.offsetWidth;
+          shown.classList.add('nf-icon-swap');
+        }
+        themeToggleBtn.setAttribute('aria-label', isDark ? 'Passer en mode clair' : 'Passer en mode sombre');
+        themeToggleBtn.setAttribute('title', isDark ? 'Mode clair' : 'Mode sombre');
+
+        const activeVariant = isDark
+          ? (root.dataset.themeDark || 'calme')
+          : (root.dataset.themeLight || 'original');
+        variantButtons.forEach((btn) => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.variant === activeVariant));
+        });
+
+        const modeKey = isDark ? 'dark' : 'light';
+        if (metaThemeColor) {
+          metaThemeColor.content = THEME_BG_META[modeKey][activeVariant] || (isDark ? '#14110e' : '#ffffff');
+        }
+      }
+
+      function toggleDarkMode() {
+        const nextDark = !root.classList.contains('dark');
+        root.classList.toggle('dark', nextDark);
+        try {
+          localStorage.setItem('pf_theme', nextDark ? 'dark' : 'light');
+          localStorage.setItem('theme', nextDark ? 'dark' : 'light');
+        } catch (e) {}
+        syncThemeUi(true);
+      }
+
+      function setThemeVariant(variant) {
+        const isDark = root.classList.contains('dark');
+        if (isDark) {
+          root.dataset.themeDark = variant;
+          try { localStorage.setItem('pf_variant_dark', variant); } catch (e) {}
+        } else {
+          root.dataset.themeLight = variant;
+          try { localStorage.setItem('pf_variant_light', variant); } catch (e) {}
+        }
+        syncThemeUi(false);
+        closeThemePopover();
+      }
+
+      function openThemePopover() {
+        if (popoverCloseTimer) {
+          window.clearTimeout(popoverCloseTimer);
+          popoverCloseTimer = null;
+        }
+        themePopover.hidden = false;
+        themePopover.classList.remove('nf-popover-out');
+        themePopover.classList.add('nf-popover-in');
+        appearanceBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeThemePopover() {
+        if (themePopover.hidden) return;
+        appearanceBtn.setAttribute('aria-expanded', 'false');
+        themePopover.classList.remove('nf-popover-in');
+        themePopover.classList.add('nf-popover-out');
+        popoverCloseTimer = window.setTimeout(() => {
+          themePopover.hidden = true;
+          themePopover.classList.remove('nf-popover-out');
+          popoverCloseTimer = null;
+        }, 150);
+      }
+
+      syncThemeUi(false);
+      themeToggleBtn.addEventListener('click', toggleDarkMode);
+      appearanceBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (themePopover.hidden) openThemePopover();
+        else closeThemePopover();
+      });
+      variantButtons.forEach((btn) => {
+        btn.addEventListener('click', () => setThemeVariant(btn.dataset.variant));
+      });
+      document.addEventListener('click', (e) => {
+        if (!themePopover.hidden && !themePopover.contains(e.target) && !appearanceBtn.contains(e.target)) {
+          closeThemePopover();
+        }
       });
 
-      article.append(h3, yr, desc, tagsDiv);
-      grid.appendChild(article);
-    });
+      /* ===================================================================
+         3. MENU MOBILE ACCESSIBLE & SUIVI DE SECTION ACTIVE
+      =================================================================== */
+      function toggleMenu(forceOpen) {
+        const willOpen = forceOpen !== undefined ? forceOpen : !navLinks.classList.contains('open');
+        navLinks.classList.toggle('open', willOpen);
+        navOverlay.classList.toggle('open', willOpen);
+        navbar.classList.toggle('menu-open', willOpen);
+        burger.setAttribute('aria-expanded', String(willOpen));
+        burger.setAttribute('aria-label', willOpen ? 'Fermer le menu' : 'Ouvrir le menu');
+        document.body.style.overflow = willOpen ? 'hidden' : '';
+      }
 
-    cards = [...document.querySelectorAll('.card')];
-    apply();
-  } catch (e) {
-    // En cas d'utilisation hors-ligne, les cartes statiques restent affichées
-  }
-}
+      burger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeThemePopover();
+        toggleMenu();
+      });
+      navOverlay.addEventListener('click', () => toggleMenu(false));
+      navLinks.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => toggleMenu(false));
+      });
 
-syncGitHubRepos();
-</script>
+      // Mise à jour de la barre de progression (fallback) + bouton Remonter en haut + lien actif
+      const supportsScrollTimeline = CSS.supports && CSS.supports('animation-timeline: scroll()');
+      const trackedSections = ['projets', 'apropos', 'faq', 'contact']
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+      const navAnchors = [...navLinks.querySelectorAll('a[href^="#"]')];
+
+      let scrollTicking = false;
+      function onScrollFrame() {
+        scrollTicking = false;
+        const y = window.scrollY || document.documentElement.scrollTop || 0;
+        if (!supportsScrollTimeline && scrollBar) {
+          const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+          scrollBar.style.transform = `scaleX(${Math.min(1, Math.max(0, y / max))})`;
+        }
+        if (backToTopBtn) {
+          backToTopBtn.hidden = y < 380;
+        }
+        if (floatingContactBtn) {
+          floatingContactBtn.hidden = y < 320;
+        }
+        let currentId = '';
+        for (const sec of trackedSections) {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= 140) currentId = sec.id;
+        }
+        navAnchors.forEach((a) => {
+          const match = a.getAttribute('href') === '#' + currentId;
+          if (match) a.setAttribute('aria-current', 'location');
+          else a.removeAttribute('aria-current');
+        });
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          window.requestAnimationFrame(onScrollFrame);
+        }
+      }, { passive: true });
+      onScrollFrame();
+
+      backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      /* ===================================================================
+         4. FILTRAGE EN PLACE (CLAVIER 3D + CHIPS + RECHERCHE DEBOUNCE 120MS)
+      =================================================================== */
+      function getCards() {
+        return [...grid.querySelectorAll('article.card')];
+      }
+
+      function syncFilterButtons() {
+        kbKeys.forEach((k) => {
+          k.setAttribute('aria-pressed', String(k.dataset.lang === activeLang));
+        });
+        filterChips.forEach((c) => {
+          const isAll = c.dataset.chip === 'all';
+          c.setAttribute('aria-pressed', String(isAll ? !activeLang : c.dataset.chip === activeLang));
+        });
+      }
+
+      function applyFilters() {
+        const query = searchInput.value.trim().toLowerCase();
+        searchClear.hidden = !query;
+        const allCards = getCards();
+        let visibleCount = 0;
+
+        allCards.forEach((card) => {
+          const langs = (card.dataset.l || '').split(' ').filter(Boolean);
+          const matchesLang = !activeLang || langs.includes(activeLang);
+          const matchesText = !query || card.textContent.toLowerCase().includes(query);
+          const show = matchesLang && matchesText;
+          card.style.display = show ? '' : 'none';
+          if (show) visibleCount++;
+        });
+
+        emptyState.style.display = visibleCount ? 'none' : 'block';
+        const suffix = activeLang ? ` · filtre ${activeLang.toUpperCase()}` : '';
+        countLabel.textContent = `${visibleCount} ${visibleCount > 1 ? 'projets affichés' : 'projet affiché'}${suffix}`;
+        syncFilterButtons();
+      }
+
+      function selectLanguage(nextLang, scrollToProjects) {
+        activeLang = activeLang === nextLang ? null : nextLang;
+        applyFilters();
+        if (scrollToProjects && activeLang) {
+          const target = document.getElementById('projets');
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
+
+      kbKeys.forEach((k) => {
+        k.addEventListener('click', () => selectLanguage(k.dataset.lang, true));
+      });
+
+      filterChips.forEach((c) => {
+        c.addEventListener('click', () => {
+          const val = c.dataset.chip;
+          activeLang = val === 'all' ? null : (activeLang === val ? null : val);
+          applyFilters();
+        });
+      });
+
+      let searchTimer = null;
+      searchInput.addEventListener('input', () => {
+        searchClear.hidden = !searchInput.value.trim();
+        window.clearTimeout(searchTimer);
+        searchTimer = window.setTimeout(applyFilters, 120);
+      });
+
+      searchClear.addEventListener('click', () => {
+        searchInput.value = '';
+        applyFilters();
+        searchInput.focus();
+      });
+
+      resetFiltersBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        activeLang = null;
+        applyFilters();
+      });
+
+      /* ===================================================================
+         5. SYSTÈME DE MODALES UNIFIÉ (.nf-modal-sheet + ORIGINE DYNAMIQUE)
+      =================================================================== */
+      function setModalOrigin(triggerEl) {
+        if (!triggerEl || typeof triggerEl.getBoundingClientRect !== 'function') {
+          modalContainer.style.transformOrigin = 'center center';
+          return;
+        }
+        const rect = triggerEl.getBoundingClientRect();
+        const x = Math.round(((rect.left + rect.width / 2) / Math.max(1, window.innerWidth)) * 100);
+        const y = Math.round(((rect.top + rect.height / 2) / Math.max(1, window.innerHeight)) * 100);
+        modalContainer.style.transformOrigin = `${Math.min(90, Math.max(10, x))}% ${Math.min(90, Math.max(10, y))}%`;
+      }
+
+      function openModal(titleText, buildBodyFn, triggerEl) {
+        if (modalCloseTimer) {
+          window.clearTimeout(modalCloseTimer);
+          modalCloseTimer = null;
+        }
+        activeTrigger = triggerEl || document.activeElement;
+        modalContainer.textContent = '';
+
+        const head = document.createElement('div');
+        head.className = 'modal-head';
+
+        const h3 = document.createElement('h3');
+        h3.id = 'modal-title';
+        h3.textContent = titleText;
+
+        const closeBtn = document.createElement('button');
+        closeBtn.type = 'button';
+        closeBtn.className = 'modal-close nf-press';
+        closeBtn.setAttribute('aria-label', 'Fermer la fenêtre');
+        closeBtn.textContent = '✕';
+        closeBtn.addEventListener('click', closeModal);
+
+        head.append(h3, closeBtn);
+
+        const body = document.createElement('div');
+        body.className = 'modal-body';
+        buildBodyFn(body);
+
+        modalContainer.append(head, body);
+        setModalOrigin(triggerEl);
+
+        modalBackdrop.hidden = false;
+        document.body.classList.add('nf-modal-open');
+        document.body.style.overflow = 'hidden';
+
+        modalContainer.classList.remove('nf-mask-exit', 'nf-mask-reveal');
+        void modalContainer.offsetWidth;
+        modalContainer.classList.add('nf-mask-reveal');
+        closeBtn.focus();
+      }
+
+      function closeModal() {
+        if (modalBackdrop.hidden) return;
+        modalContainer.classList.remove('nf-mask-reveal');
+        modalContainer.classList.add('nf-mask-exit');
+        document.body.classList.remove('nf-modal-open');
+        modalCloseTimer = window.setTimeout(() => {
+          modalBackdrop.hidden = true;
+          modalContainer.classList.remove('nf-mask-exit');
+          document.body.style.overflow = '';
+          if (activeTrigger && typeof activeTrigger.focus === 'function') {
+            activeTrigger.focus();
+          }
+          modalCloseTimer = null;
+        }, 175);
+      }
+
+      modalBackdrop.addEventListener('click', (e) => {
+        if (e.target === modalBackdrop) closeModal();
+      });
+
+      function openProjectModal(card, triggerEl) {
+        const title = card.dataset.title || card.querySelector('h3')?.textContent || 'Projet';
+        const meta = card.dataset.meta || card.querySelector('.yr')?.textContent || '';
+        const summary = card.dataset.summary || card.querySelector('.desc')?.textContent || '';
+        const repoUrl = safeExternalUrl(card.dataset.url || '');
+        const demoUrl = safeExternalUrl(card.dataset.demo || '');
+        const tagTexts = [...card.querySelectorAll('.tags span')].map((s) => s.textContent);
+
+        openModal(title, (body) => {
+          if (meta) {
+            const pMeta = document.createElement('p');
+            const strong = document.createElement('strong');
+            strong.textContent = meta;
+            pMeta.appendChild(strong);
+            body.appendChild(pMeta);
+          }
+
+          const pDesc = document.createElement('p');
+          pDesc.textContent = summary;
+          body.appendChild(pDesc);
+
+          if (tagTexts.length) {
+            const tagsDiv = document.createElement('div');
+            tagsDiv.className = 'tags';
+            tagTexts.forEach((t) => {
+              const span = document.createElement('span');
+              span.textContent = t;
+              tagsDiv.appendChild(span);
+            });
+            body.appendChild(tagsDiv);
+          }
+
+          const actions = document.createElement('div');
+          actions.className = 'modal-actions';
+
+          if (demoUrl) {
+            const aDemo = document.createElement('a');
+            aDemo.className = 'btn-primary nf-press';
+            aDemo.href = demoUrl;
+            aDemo.target = '_blank';
+            aDemo.rel = 'noopener noreferrer';
+            aDemo.textContent = 'Ouvrir l’application ↗';
+            actions.appendChild(aDemo);
+          }
+          if (repoUrl) {
+            const aRepo = document.createElement('a');
+            aRepo.className = demoUrl ? 'btn-secondary nf-press' : 'btn-primary nf-press';
+            aRepo.href = repoUrl;
+            aRepo.target = '_blank';
+            aRepo.rel = 'noopener noreferrer';
+            aRepo.textContent = repoUrl.includes('gitlab') ? 'Voir sur GitLab ↗' : 'Voir le dépôt GitHub ↗';
+            actions.appendChild(aRepo);
+          }
+          if (actions.childElementCount) body.appendChild(actions);
+        }, triggerEl);
+      }
+
+      function openContactModal(triggerEl) {
+        openModal('Contacter Jérémy Cardoso', (body) => {
+          const intro = document.createElement('p');
+          intro.textContent = 'Disponible pour échanger sur un stage en développement (janvier–février 2027) sur Bordeaux, la région parisienne et la Normandie.';
+          body.appendChild(intro);
+
+          const emailRow = document.createElement('div');
+          emailRow.className = 'email-row nf-concentric-inner';
+
+          const code = document.createElement('code');
+          code.textContent = CONTACT_EMAIL;
+
+          const copyBtn = document.createElement('button');
+          copyBtn.type = 'button';
+          copyBtn.className = 'btn-secondary nf-press';
+          copyBtn.style.minHeight = '38px';
+          copyBtn.style.padding = '0 14px';
+          const copySpan = document.createElement('span');
+          copySpan.textContent = 'Copier';
+          copyBtn.appendChild(copySpan);
+          copyBtn.addEventListener('click', () => copyEmail(copyBtn));
+
+          emailRow.append(code, copyBtn);
+          body.appendChild(emailRow);
+
+          const actions = document.createElement('div');
+          actions.className = 'modal-actions';
+
+          const mailto = document.createElement('a');
+          mailto.className = 'btn-primary nf-press';
+          mailto.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent('Contact via Portfolio — Stage 2027');
+          mailto.textContent = 'Écrire un e-mail';
+          actions.appendChild(mailto);
+
+          [
+            { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/in/j%C3%A9r%C3%A9my-cardoso-0615a4387/' },
+            { label: 'GitHub ↗', href: 'https://github.com/Striploos' },
+            { label: 'GitLab ↗', href: 'https://gitlab-ce.iut.u-bordeaux.fr/jecardoso' },
+          ].forEach((item) => {
+            const a = document.createElement('a');
+            a.className = 'btn-secondary nf-press';
+            a.href = item.href;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            a.textContent = item.label;
+            actions.appendChild(a);
+          });
+
+          body.appendChild(actions);
+        }, triggerEl);
+      }
+
+      function openPrivacyModal(triggerEl) {
+        openModal('Confidentialité & RGPD', (body) => {
+          const p1 = document.createElement('p');
+          p1.textContent = 'Ce portfolio ne dépose aucun cookie non essentiel, aucun traceur publicitaire et aucun outil d’analyse tiers. Seul le choix de thème est enregistré localement dans votre navigateur (localStorage).';
+
+          const p2 = document.createElement('p');
+          p2.textContent = 'Pour afficher automatiquement les dépôts publics récents, votre navigateur interroge en lecture seule l’API publique GitHub (api.github.com) sans transmettre aucune donnée personnelle.';
+
+          const actions = document.createElement('div');
+          actions.className = 'modal-actions';
+
+          const link = document.createElement('a');
+          link.className = 'btn-primary nf-press';
+          link.href = 'privacy.html';
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.textContent = 'Lire la page légale complète ↗';
+          actions.appendChild(link);
+
+          body.append(p1, p2, actions);
+        }, triggerEl);
+      }
+
+      // Délégation globale des clics (cartes projets, contact, confidentialité, copie e-mail)
+      document.addEventListener('click', (e) => {
+        const contactTrigger = e.target.closest('[data-open-contact]');
+        if (contactTrigger) {
+          closeThemePopover();
+          openContactModal(contactTrigger);
+          return;
+        }
+        const privacyTrigger = e.target.closest('[data-open-privacy]');
+        if (privacyTrigger) {
+          closeThemePopover();
+          openPrivacyModal(privacyTrigger);
+          return;
+        }
+        const copyTrigger = e.target.closest('[data-copy-email]');
+        if (copyTrigger) {
+          copyEmail(copyTrigger);
+          return;
+        }
+        const card = e.target.closest('article.card');
+        if (card && !e.target.closest('a')) {
+          openProjectModal(card, card);
+        }
+      });
+
+      grid.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          const card = e.target.closest('article.card');
+          if (card && !e.target.closest('a')) {
+            e.preventDefault();
+            openProjectModal(card, card);
+          }
+        }
+      });
+
+      // Raccourcis clavier : Escape (modale / popover / menu) & '/' (recherche)
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (!modalBackdrop.hidden) {
+            closeModal();
+            return;
+          }
+          if (!themePopover.hidden) {
+            closeThemePopover();
+            appearanceBtn.focus();
+            return;
+          }
+          if (navLinks.classList.contains('open')) {
+            toggleMenu(false);
+            burger.focus();
+          }
+          return;
+        }
+        if (
+          e.key === '/' &&
+          modalBackdrop.hidden &&
+          !/INPUT|TEXTAREA|SELECT/.test((document.activeElement && document.activeElement.tagName) || '')
+        ) {
+          e.preventDefault();
+          searchInput.focus();
+          searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      });
+
+      /* ===================================================================
+         6. SYNCHRONISATION AUTOMATIQUE DES DÉPÔTS GITHUB (DOM SÉCURISÉ)
+      =================================================================== */
+      function normalizeRepoName(name) {
+        return (name || '').toLowerCase().replace(/[-_\s]/g, '').replace(/main$/, '');
+      }
+
+      function mapGitHubLangToKeys(ghLang, topics, name, desc) {
+        const list = Array.isArray(topics) ? topics : [];
+        const raw = `${ghLang || ''} ${list.join(' ')} ${name || ''} ${desc || ''}`.toLowerCase();
+        const mapped = new Set();
+        if (raw.includes('java') && !raw.includes('javascript')) mapped.add('java');
+        if (raw.includes('c#') || raw.includes('csharp') || raw.includes('dotnet')) mapped.add('c#');
+        if (
+          raw.includes('javascript') || raw.includes('typescript') || raw.includes('html') ||
+          raw.includes('css') || raw.includes('node') || raw.includes('react') || raw.includes('vue')
+        ) mapped.add('js');
+        if (raw.includes('python')) mapped.add('python');
+        if (raw.includes('sql') || raw.includes('database') || raw.includes('sqlite') || raw.includes('postgres') || raw.includes('mysql')) mapped.add('sql');
+        if (raw.includes('linux') || raw.includes('shell') || raw.includes('bash') || ghLang === 'C' || ghLang === 'C++' || ghLang === 'Shell') mapped.add('linux');
+        return mapped.size ? [...mapped].join(' ') : 'js';
+      }
+
+      function formatRepoTitle(name) {
+        return String(name || '')
+          .replace(/[-_]+/g, ' ')
+          .replace(/\b\w/g, (l) => l.toUpperCase());
+      }
+
+      async function syncGitHubRepos() {
+        const skel = document.getElementById('github-skeleton');
+        try {
+          const controller = new AbortController();
+          const timeoutId = window.setTimeout(() => controller.abort(), 6000);
+          const res = await fetch(
+            `https://api.github.com/users/${GITHUB_USER}/repos?per_page=100&sort=updated`,
+            { signal: controller.signal, headers: { Accept: 'application/vnd.github+json' } }
+          );
+          window.clearTimeout(timeoutId);
+          if (!res.ok) return;
+          const repos = await res.json();
+          if (!Array.isArray(repos)) return;
+
+          const existingCards = getCards();
+          const existingKeys = new Set(
+            existingCards.map((c) => normalizeRepoName(c.dataset.repo || c.querySelector('h3')?.textContent))
+          );
+
+          let staggerIdx = existingCards.length;
+
+          repos.forEach((repo) => {
+            if (!repo || !repo.name || repo.fork) return;
+            const lowerName = String(repo.name).toLowerCase();
+            if (EXCLUDED_REPOS.has(lowerName)) return;
+
+            const norm = normalizeRepoName(repo.name);
+            const matchedCard = existingCards.find((c) => {
+              const k = normalizeRepoName(c.dataset.repo || c.querySelector('h3')?.textContent);
+              return k && (norm.includes(k) || k.includes(norm));
+            });
+
+            if (matchedCard) {
+              const verifiedUrl = safeExternalUrl(repo.html_url);
+              if (verifiedUrl && !matchedCard.dataset.url) {
+                matchedCard.dataset.url = verifiedUrl;
+              }
+              return;
+            }
+            if (existingKeys.has(norm)) return;
+            existingKeys.add(norm);
+
+            const year = repo.created_at ? new Date(repo.created_at).getFullYear() : 2026;
+            const dataL = mapGitHubLangToKeys(repo.language, repo.topics, repo.name, repo.description);
+            const tags = [];
+            if (repo.language) tags.push(String(repo.language));
+            if (Array.isArray(repo.topics)) {
+              repo.topics.slice(0, 3).forEach((t) => {
+                const str = String(t);
+                if (!tags.some((x) => x.toLowerCase() === str.toLowerCase())) tags.push(str);
+              });
+            }
+            if (!tags.length) tags.push('GitHub');
+
+            const repoUrl = safeExternalUrl(repo.html_url);
+            const homepageUrl = safeExternalUrl(repo.homepage);
+            const titleText = formatRepoTitle(repo.name);
+            const descText = repo.description || 'Projet open-source disponible sur mon dépôt GitHub Striploos.';
+            const metaText = `${year} · Projet GitHub`;
+
+            const article = document.createElement('article');
+            article.className = 'card nf-concentric-outer nf-lift nf-stagger';
+            article.style.setProperty('--stagger-i', String(Math.min(staggerIdx++, 9)));
+            article.tabIndex = 0;
+            article.dataset.l = dataL;
+            article.dataset.repo = norm;
+            article.dataset.title = titleText;
+            article.dataset.meta = metaText;
+            article.dataset.summary = descText;
+            if (repoUrl) article.dataset.url = repoUrl;
+            if (homepageUrl) article.dataset.demo = homepageUrl;
+
+            const top = document.createElement('div');
+            top.className = 'card-top';
+            const h3 = document.createElement('h3');
+            h3.textContent = titleText;
+            top.appendChild(h3);
+
+            const yr = document.createElement('p');
+            yr.className = 'yr';
+            yr.textContent = metaText;
+
+            const desc = document.createElement('p');
+            desc.className = 'desc';
+            desc.textContent = descText;
+
+            const tagsDiv = document.createElement('div');
+            tagsDiv.className = 'tags';
+            tags.forEach((t) => {
+              const span = document.createElement('span');
+              span.textContent = t;
+              tagsDiv.appendChild(span);
+            });
+
+            const foot = document.createElement('div');
+            foot.className = 'card-foot';
+            const footLabel = document.createElement('span');
+            footLabel.textContent = 'Voir les détails';
+            const links = document.createElement('div');
+            links.className = 'card-foot-links';
+            if (homepageUrl) {
+              const aDemo = document.createElement('a');
+              aDemo.className = 'card-link';
+              aDemo.href = homepageUrl;
+              aDemo.target = '_blank';
+              aDemo.rel = 'noopener noreferrer';
+              aDemo.textContent = 'Ouvrir ↗';
+              links.appendChild(aDemo);
+            }
+            if (repoUrl) {
+              const aRepo = document.createElement('a');
+              aRepo.className = 'card-link';
+              aRepo.href = repoUrl;
+              aRepo.target = '_blank';
+              aRepo.rel = 'noopener noreferrer';
+              aRepo.textContent = 'GitHub ↗';
+              links.appendChild(aRepo);
+            }
+            foot.append(footLabel, links);
+
+            article.append(top, yr, desc, tagsDiv, foot);
+            grid.appendChild(article);
+          });
+        } catch (e) {
+          // Mode hors-ligne ou API indisponible : les cartes statiques restent affichées
+        } finally {
+          if (skel) skel.remove();
+          applyFilters();
+        }
+      }
+
+      applyFilters();
+      syncGitHubRepos();
+    })();
+  </script>
 </body>
 </html>
